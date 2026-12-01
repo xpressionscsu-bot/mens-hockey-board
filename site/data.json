@@ -2,58 +2,58 @@
   "poll": {
     "source": "https://www.uscho.com/rankings/d-i-mens-poll/",
     "name": "USCHO.com Division I Men's Poll",
-    "poll_date": "2026-11-23",
-    "week_of": "Week of Nov. 23",
+    "poll_date": "2026-11-30",
+    "week_of": "Week of Nov. 30",
     "rows": [
       {
         "rank": 1,
         "team": "Wisconsin",
         "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Wisconsin.png",
         "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Wisconsin_2.png",
-        "first_place_votes": 26,
-        "record": "10-1-1",
-        "points": 967,
-        "last_rank": 2
+        "first_place_votes": 31,
+        "record": "12-1-1",
+        "points": 975,
+        "last_rank": 1
       },
       {
         "rank": 2,
         "team": "Michigan",
         "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Michigan.png",
         "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Michigan_2.png",
-        "first_place_votes": 20,
-        "record": "11-2-0",
-        "points": 965,
-        "last_rank": 1
+        "first_place_votes": 14,
+        "record": "13-2-0",
+        "points": 959,
+        "last_rank": 2
       },
       {
         "rank": 3,
-        "team": "Minnesota Duluth",
-        "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Minnesota Duluth.png",
-        "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Minnesota Duluth_2.png",
-        "first_place_votes": 0,
-        "record": "11-3-2",
-        "points": 835,
-        "last_rank": 5
+        "team": "Providence",
+        "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Providence.png",
+        "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Providence_2.png",
+        "first_place_votes": 1,
+        "record": "12-2-0",
+        "points": 798,
+        "last_rank": 9
       },
       {
         "rank": 4,
-        "team": "North Dakota",
-        "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\North Dakota.png",
-        "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\North Dakota_2.png",
-        "first_place_votes": 0,
-        "record": "9-3-1",
-        "points": 766,
-        "last_rank": 7
-      },
-      {
-        "rank": 5,
         "team": "Dartmouth",
         "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Dartmouth.png",
         "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Dartmouth_2.png",
         "first_place_votes": 3,
-        "record": "6-0-0",
-        "points": 746,
-        "last_rank": 6
+        "record": "7-0-1",
+        "points": 797,
+        "last_rank": 5
+      },
+      {
+        "rank": 5,
+        "team": "Minnesota Duluth",
+        "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Minnesota Duluth.png",
+        "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Minnesota Duluth_2.png",
+        "first_place_votes": 0,
+        "record": "12-4-2",
+        "points": 768,
+        "last_rank": 3
       },
       {
         "rank": 6,
@@ -62,8 +62,8 @@
         "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Augustana_2.png",
         "first_place_votes": 1,
         "record": "11-0-3",
-        "points": 699,
-        "last_rank": 10
+        "points": 757,
+        "last_rank": 6
       },
       {
         "rank": 7,
@@ -71,49 +71,49 @@
         "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Denver.png",
         "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Denver_2.png",
         "first_place_votes": 0,
-        "record": "9-3-2",
-        "points": 693,
-        "last_rank": 3
+        "record": "10-4-2",
+        "points": 706,
+        "last_rank": 7
       },
       {
         "rank": 8,
-        "team": "Quinnipiac",
-        "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Quinnipiac.png",
-        "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Quinnipiac_2.png",
+        "team": "North Dakota",
+        "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\North Dakota.png",
+        "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\North Dakota_2.png",
         "first_place_votes": 0,
-        "record": "9-3-1",
-        "points": 658,
-        "last_rank": 8
+        "record": "10-4-1",
+        "points": 656,
+        "last_rank": 4
       },
       {
         "rank": 9,
-        "team": "Providence",
-        "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Providence.png",
-        "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Providence_2.png",
-        "first_place_votes": 0,
-        "record": "10-2-0",
-        "points": 655,
-        "last_rank": 11
-      },
-      {
-        "rank": 10,
         "team": "Michigan State",
         "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Michigan State.png",
         "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Michigan State_2.png",
         "first_place_votes": 0,
         "record": "7-4-1",
-        "points": 634,
-        "last_rank": 9
+        "points": 621,
+        "last_rank": 10
       },
       {
-        "rank": 11,
+        "rank": 10,
         "team": "Western Michigan",
         "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Western Michigan.png",
         "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Western Michigan_2.png",
         "first_place_votes": 0,
         "record": "8-4-1",
-        "points": 525,
-        "last_rank": 4
+        "points": 529,
+        "last_rank": 11
+      },
+      {
+        "rank": 11,
+        "team": "Quinnipiac",
+        "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Quinnipiac.png",
+        "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Quinnipiac_2.png",
+        "first_place_votes": 0,
+        "record": "9-4-1",
+        "points": 515,
+        "last_rank": 8
       },
       {
         "rank": 12,
@@ -122,28 +122,28 @@
         "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Michigan Tech_2.png",
         "first_place_votes": 0,
         "record": "9-3-2",
-        "points": 410,
-        "last_rank": 15
+        "points": 400,
+        "last_rank": 12
       },
       {
         "rank": 13,
-        "team": "Boston University",
-        "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Boston University.png",
-        "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Boston University_2.png",
-        "first_place_votes": 0,
-        "record": "8-5-1",
-        "points": 377,
-        "last_rank": 13
-      },
-      {
-        "rank": 14,
         "team": "Miami",
         "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Miami.png",
         "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Miami_2.png",
         "first_place_votes": 0,
-        "record": "10-4-0",
-        "points": 333,
-        "last_rank": 18
+        "record": "12-4-0",
+        "points": 393,
+        "last_rank": 14
+      },
+      {
+        "rank": 14,
+        "team": "Boston University",
+        "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Boston University.png",
+        "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Boston University_2.png",
+        "first_place_votes": 0,
+        "record": "9-6-1",
+        "points": 364,
+        "last_rank": 13
       },
       {
         "rank": 15,
@@ -151,9 +151,9 @@
         "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Army.png",
         "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Army_2.png",
         "first_place_votes": 0,
-        "record": "8-2-0",
-        "points": 262,
-        "last_rank": 16
+        "record": "10-2-0",
+        "points": 337,
+        "last_rank": 15
       },
       {
         "rank": 16,
@@ -161,9 +161,9 @@
         "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Northeastern.png",
         "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Northeastern_2.png",
         "first_place_votes": 0,
-        "record": "7-3-0",
-        "points": 241,
-        "last_rank": 13
+        "record": "8-3-1",
+        "points": 292,
+        "last_rank": 16
       },
       {
         "rank": 17,
@@ -171,43 +171,43 @@
         "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Merrimack.png",
         "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Merrimack_2.png",
         "first_place_votes": 0,
-        "record": "7-4-2",
-        "points": 207,
+        "record": "9-4-2",
+        "points": 233,
         "last_rank": 17
       },
       {
         "rank": 18,
-        "team": "Colorado College",
-        "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Colorado College.png",
-        "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Colorado College_2.png",
+        "team": "Omaha",
+        "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Omaha.png",
+        "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Omaha_2.png",
         "first_place_votes": 0,
-        "record": "7-6-1",
-        "points": 194,
-        "last_rank": 12
+        "record": "8-5-1",
+        "points": 100,
+        "last_rank": null
       },
       {
         "rank": 19,
-        "team": "Vermont",
-        "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Vermont.png",
-        "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Vermont_2.png",
+        "team": "Minnesota",
+        "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Minnesota.png",
+        "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Minnesota_2.png",
         "first_place_votes": 0,
-        "record": "7-4-2",
-        "points": 101,
+        "record": "7-4-3",
+        "points": 86,
         "last_rank": null
       },
       {
         "rank": 20,
-        "team": "Boston College",
-        "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Boston College.png",
-        "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Boston College_2.png",
+        "team": "Vermont",
+        "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Vermont.png",
+        "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Vermont_2.png",
         "first_place_votes": 0,
-        "record": "6-5-2",
-        "points": 57,
-        "last_rank": null
+        "record": "8-5-2",
+        "points": 71,
+        "last_rank": 19
       }
     ],
     "status": "ok",
-    "updated_at": "2026-11-23T22:41:46+00:00"
+    "updated_at": "2026-12-01T00:08:23+00:00"
   },
   "standings": {
     "source": "https://nchchockey.com/standings.aspx?path=mhockey",
@@ -508,5 +508,5 @@
     "status": "ok",
     "updated_at": "2026-11-29T19:19:38+00:00"
   },
-  "generated_at": "2026-11-29T19:19:38+00:00"
+  "generated_at": "2026-12-01T00:08:23+00:00"
 }
