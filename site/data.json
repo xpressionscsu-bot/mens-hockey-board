@@ -505,8 +505,9 @@
         }
       }
     ],
-    "status": "ok",
-    "updated_at": "2026-11-29T19:19:38+00:00"
+    "status": "stale",
+    "updated_at": "2026-11-29T19:19:38+00:00",
+    "error": "503 Server Error: Service Unavailable for url: https://nchchockey.com/standings.aspx?path=mhockey"
   },
-  "generated_at": "2026-12-01T00:08:23+00:00"
+  "generated_at": "2026-12-03T13:31:49+00:00"
 }
