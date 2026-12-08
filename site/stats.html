@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Men's Hockey Stats</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+/* Layout: header with a way back to the poll page, a row of controls, a team-ranking matrix (Teams tab only), then one stat table at a time. */
+:root {
+  --bg: #f2f5f8;
+  --surface: #ffffff;
+  --fg: #0e1b2b;
+  --muted: #5a6b7e;
+  --line: #d5dde6;
+  --accent: #0b7a75;
+  --ice: #1d4f7c;
+  --member-tint: #e6eef6;
+  --warn-bg: #fff3d6;
+  --warn-fg: #6b4a00;
+  --font-display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-body: "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0b141f; --surface: #111e2d; --fg: #e8eef5; --muted: #93a3b5; --line: #25364a;
+    --accent: #4fd1c5; --ice: #7fb3e6; --member-tint: #16293d;
+    --warn-bg: #3a2e10; --warn-fg: #f2d38a;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0b141f; --surface: #111e2d; --fg: #e8eef5; --muted: #93a3b5; --line: #25364a;
+  --accent: #4fd1c5; --ice: #7fb3e6; --member-tint: #16293d;
+  --warn-bg: #3a2e10; --warn-fg: #f2d38a;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--fg);
+  font-family: var(--font-body); font-size: 15px; line-height: 1.45;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 24px 40px;
+}
+.wrap { max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px; }
+header { display: flex; flex-direction: column; gap: 6px; border-bottom: 3px solid var(--accent); padding-bottom: 14px; }
+h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(2rem, 6vw, 3.2rem); line-height: 1; letter-spacing: 0.01em; text-transform: uppercase; margin: 0; text-wrap: balance; }
+.asof { color: var(--muted); font-size: 0.9rem; margin: 0; }
+.nav a { font-family: var(--font-display); font-weight: 600; font-size: 1rem; letter-spacing: 0.06em; text-transform: uppercase; }
+a { color: var(--ice); text-underline-offset: 2px; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.controls { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; background: var(--surface); max-width: 100%; }
+.seg button { font: 600 0.95rem var(--font-body); padding: 8px 16px; min-height: 40px; border: 0; background: transparent; color: var(--fg); cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--line); }
+.seg button[aria-pressed="true"] { background: var(--ice); color: var(--surface); }
+
+section { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; min-width: 0; }
+.sec-head { padding: 14px 16px 6px; display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; justify-content: space-between; }
+h2 { font-family: var(--font-display); font-weight: 600; font-size: 1.5rem; text-transform: uppercase; letter-spacing: 0.04em; margin: 0; color: var(--ice); }
+.meta { color: var(--muted); font-size: 0.85rem; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; padding: 8px 16px 14px; }
+.chip { font: 500 0.9rem var(--font-body); padding: 6px 12px; min-height: 34px; border-radius: 999px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--ice); border-color: var(--ice); color: var(--surface); }
+
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { padding: 9px 10px; text-align: right; white-space: nowrap; border-top: 1px solid var(--line); }
+th { font-family: var(--font-display); font-weight: 600; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); border-top: 2px solid var(--fg); background: var(--surface); }
+th.l, td.l { text-align: left; }
+td.rk { font-family: var(--font-display); font-weight: 700; font-size: 1.25rem; width: 2.4em; text-align: center; }
+td.nat { color: var(--muted); }
+td.team { font-weight: 600; }
+tr.member td { background: var(--member-tint); }
+tr.scsu td { background: color-mix(in srgb, var(--accent) 16%, var(--surface)); font-weight: 700; }
+tr.scsu td:first-child { box-shadow: inset 4px 0 0 var(--accent); }
+.tag { display: inline-block; font-family: var(--font-display); font-weight: 600; font-size: 0.72rem; letter-spacing: 0.08em; padding: 1px 6px; border-radius: 3px; background: var(--ice); color: var(--surface); margin-left: 6px; vertical-align: 2px; }
+
+.matrix th, .matrix td { text-align: center; }
+.matrix th.l, .matrix td.l { text-align: left; }
+.matrix td.l { position: sticky; left: 0; background: var(--surface); font-weight: 600; }
+.matrix td.heat { background: color-mix(in srgb, var(--accent) var(--p, 0%), var(--surface)); font-weight: 600; min-width: 3.6em; }
+.matrix td.none { color: var(--muted); }
+.matrix td.avg { color: var(--muted); }
+
+.note { padding: 12px 16px 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.85rem; }
+.note p { margin: 0; }
+.stale { background: var(--warn-bg); color: var(--warn-fg); padding: 8px 16px; font-size: 0.85rem; border-top: 1px solid var(--line); }
+.empty { padding: 20px 16px; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <nav class="nav"><a href="index.html">&larr; Poll &amp; standings</a></nav>
+    <h1>Men's Hockey Stats</h1>
+    <p class="asof" id="asof">Loading the latest stats…</p>
+  </header>
+
+  <div class="controls" id="controls" hidden>
+    <div class="seg" role="group" aria-label="Show players and teams from">
+      <button type="button" id="scope-all" data-scope="all" aria-pressed="true">All Division I</button>
+      <button type="button" id="scope-conf" data-scope="conf" aria-pressed="false">Conference only</button>
+    </div>
+    <div class="seg" role="group" aria-label="Kind of statistic">
+      <button type="button" data-tab="skaters" aria-pressed="true">Skaters</button>
+      <button type="button" data-tab="goalies" aria-pressed="false">Goalies</button>
+      <button type="button" data-tab="teams" aria-pressed="false">Teams</button>
+    </div>
+  </div>
+
+  <section id="matrix-sec" aria-labelledby="matrix-h" hidden>
+    <div class="sec-head">
+      <h2 id="matrix-h">Team rankings</h2>
+      <span class="meta" id="matrix-meta"></span>
+    </div>
+    <div id="matrix-body"></div>
+  </section>
+
+  <section id="table-sec" aria-labelledby="table-h" hidden>
+    <div class="sec-head">
+      <h2 id="table-h">Leaders</h2>
+      <span class="meta" id="table-meta"></span>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Statistic"></div>
+    <div id="table-body"></div>
+  </section>
+
+  <p class="asof" id="sources"></p>
+</div>
+
+<script>
+var STATE = { scope: "all", tab: "skaters", pick: {} };
+var DATA = null;
+var LEFT = { name: 1, team: 1, cl: 1, class: 1, yr: 1, pos: 1 };
+var SKIP_IN_MATRIX = { "team-penalty-minutes-per-game": 1 };
+
+function esc(s) {
+  return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) {
+    return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
+  });
+}
+function isLeft(h) { return LEFT[String(h).toLowerCase().replace(/[^a-z]/g, "")] === 1; }
+function fmtDate(iso) {
+  if (!iso) return "";
+  var p = iso.split("-");
+  return new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
+}
+function fmtStamp(iso) {
+  if (!iso) return "";
+  return new Date(iso).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+}
+function staleNote(list) {
+  if (!list || list.status === "ok" || !list.status) return "";
+  return '<div class="stale">This list could not be refreshed. Showing the last copy that worked.</div>';
+}
+
+function renderChips(lists, activeKey) {
+  return lists.map(function (l) {
+    return '<button type="button" class="chip" data-key="' + esc(l.key) + '" aria-pressed="' + (l.key === activeKey) + '">' + esc(l.label) + "</button>";
+  }).join("");
+}
+
+function isScsu(name) { return /^\s*(st\.?|saint)\s+cloud/i.test(String(name == null ? "" : name)); }
+
+function renderTable(list, scope, confName) {
+  if (!list) return '<div class="empty">No statistics yet.</div>';
+  if (!list.rows || !list.rows.length) {
+    return '<div class="empty">This list is not available yet.</div>' + staleNote(list);
+  }
+  var conf = scope === "conf";
+  var rows = conf ? list.rows.filter(function (r) { return r.conf; }) : list.rows.filter(function (r) { return r.top; });
+  if (conf && list.section !== "teams") rows = rows.slice(0, 15);
+  if (!rows.length) {
+    return '<div class="empty">No ' + esc(confName || "conference") + " teams appear in this list yet.</div>" + staleNote(list);
+  }
+  var head = "<th>" + (conf ? "Conf." : "#") + "</th>" + (conf ? "<th>Nat.</th>" : "") +
+    list.columns.map(function (c) { return '<th class="' + (isLeft(c) ? "l" : "") + '">' + esc(c) + "</th>"; }).join("");
+  var body = rows.map(function (r) {
+    var cells = r.cells.map(function (v, i) {
+      if (i === list.team_col) {
+        return '<td class="l team">' + esc(v) + (!conf && r.conf ? '<span class="tag">' + esc(confName) + "</span>" : "") + "</td>";
+      }
+      return '<td class="' + (isLeft(list.columns[i]) ? "l" : "") + '">' + esc(v) + "</td>";
+    }).join("");
+    var isS = isScsu(r.team) || isScsu(r.cells[list.team_col]);
+    return "<tr" + (isS ? ' class="scsu"' : (!conf && r.conf ? ' class="member"' : "")) + '><td class="rk">' + esc(conf ? r.conf_rank : r.rank) + "</td>" +
+      (conf ? '<td class="nat">' + esc(r.rank) + "</td>" : "") + cells + "</tr>";
+  }).join("");
+  var note = list.section === "teams" ? "" :
+    '<div class="note"><p>Tied players share a rank (T). ' + (conf ? "Conf. is the rank among " + esc(confName) + " players, Nat. is the national rank." : "Shaded rows are " + esc(confName) + " players; St. Cloud State is highlighted in bold with a red edge.") + "</p></div>";
+  return '<div class="scroll"><table><thead><tr>' + head + "</tr></thead><tbody>" + body + "</tbody></table></div>" + staleNote(list) + note;
+}
+
+function renderMatrix(lists, conf) {
+  var usable = (lists || []).filter(function (l) { return l.rows && l.rows.length && !SKIP_IN_MATRIX[l.key]; });
+  if (!usable.length) return '<div class="empty">Team rankings are not available yet.</div>';
+  var teams = conf.teams.map(function (team) {
+    var ranks = usable.map(function (l) {
+      var r = l.rows.filter(function (x) { return x.conf === team; })[0];
+      return r ? { n: r.n, rank: r.rank, total: l.total } : null;
+    });
+    var got = ranks.filter(Boolean);
+    var mean = got.length ? got.reduce(function (a, x) { return a + x.n; }, 0) / got.length : null;
+    return { team: team, ranks: ranks, mean: mean };
+  }).sort(function (a, b) { return (a.mean == null ? 1e9 : a.mean) - (b.mean == null ? 1e9 : b.mean); });
+  var head = '<th class="l">Team</th>' + usable.map(function (l) {
+    return '<th title="' + esc(l.label) + '">' + esc(l.short || l.label) + "</th>";
+  }).join("") + "<th>Avg.</th>";
+  var body = teams.map(function (t) {
+    var cells = t.ranks.map(function (x) {
+      if (!x) return '<td class="heat none">–</td>';
+      var p = x.total > 1 ? Math.round((1 - (x.n - 1) / (x.total - 1)) * 45) : 45;
+      return '<td class="heat" style="--p:' + p + '%">' + esc(x.rank) + "</td>";
+    }).join("");
+    return '<tr' + (isScsu(t.team) ? ' class="scsu"' : '') + '><td class="l">' + esc(t.team) + "</td>" + cells + '<td class="avg">' + (t.mean == null ? "–" : t.mean.toFixed(1)) + "</td></tr>";
+  }).join("");
+  return '<div class="scroll matrix"><table><thead><tr>' + head + "</tr></thead><tbody>" + body + "</tbody></table></div>" +
+    '<div class="note"><p>National rank among all Division I teams in each category. 1 is best, and a darker cell is a better rank. Penalty minutes are not included. Teams are ordered by their average rank.</p></div>';
+}
+
+function fromPublic(d) {
+  if (!d || !d.ncaa) return d;
+  var sections = {};
+  Object.keys(d.ncaa).forEach(function (sec) {
+    var who = sec === "teams" ? "teams" : "players";
+    sections[sec] = Object.keys(d.ncaa[sec]).map(function (key) {
+      var st = d.ncaa[sec][key], cols = st.columns || [];
+      var fields = cols.map(function (c) { return c.field; });
+      var rows = [], seen = {};
+      function cellsOf(e) { return fields.map(function (f) { return e[f] == null ? "" : e[f]; }); }
+      (st[who] || []).forEach(function (e) {
+        var r = { rank: e.rank, n: e.rank_number, team: e.team || "", conf: e.school || null, top: true, cells: cellsOf(e) };
+        if (e.conference_rank) r.conf_rank = e.conference_rank;
+        rows.push(r); seen[r.n + "|" + r.cells.join("|")] = r;
+      });
+      var cst = (d.conference[sec] || {})[key] || {};
+      (cst[who] || []).forEach(function (e) {
+        var cells = cellsOf(e), k = e.rank_number + "|" + cells.join("|");
+        if (seen[k]) seen[k].conf_rank = e.rank;
+        else rows.push({ rank: e.national_rank, n: e.rank_number, team: e.team || "", conf: e.school || null, top: false, cells: cells, conf_rank: e.rank });
+      });
+      return { key: key, label: st.label, short: st.short, section: sec, source: st.source, status: st.status,
+        total: st.total, columns: cols.map(function (c) { return c.label; }),
+        team_col: Math.max(0, fields.indexOf("team")), rows: rows };
+    });
+  });
+  return { league: d.league, source: d.source, through: d.through, status: d.status, generated_at: d.generated_at,
+    conference: { name: d.conference_name, teams: d.conference_teams || [] }, sections: sections };
+}
+
+function activeList(tab) {
+  var lists = (DATA.sections && DATA.sections[tab]) || [];
+  var found = lists.filter(function (l) { return l.key === STATE.pick[tab]; })[0];
+  return found || lists.filter(function (l) { return l.rows && l.rows.length; })[0] || lists[0];
+}
+
+function $(id) { return document.getElementById(id); }
+
+function render() {
+  var conf = DATA.conference || { name: "Conference", teams: [] };
+  var lists = (DATA.sections && DATA.sections[STATE.tab]) || [];
+  var act = activeList(STATE.tab);
+  Array.prototype.forEach.call(document.querySelectorAll("[data-scope]"), function (b) {
+    b.setAttribute("aria-pressed", String(b.getAttribute("data-scope") === STATE.scope));
+  });
+  Array.prototype.forEach.call(document.querySelectorAll("[data-tab]"), function (b) {
+    b.setAttribute("aria-pressed", String(b.getAttribute("data-tab") === STATE.tab));
+  });
+  $("chips").innerHTML = renderChips(lists, act && act.key);
+  $("table-body").innerHTML = renderTable(act, STATE.scope, conf.name);
+  $("table-h").textContent = act ? act.label : "Statistics";
+  $("table-meta").innerHTML = (STATE.scope === "conf" ? esc(conf.name) + " only" : "All Division I") +
+    (act && act.source ? ' · <a href="' + esc(act.source) + '">NCAA.com</a>' : "");
+  $("matrix-sec").hidden = STATE.tab !== "teams";
+  if (STATE.tab === "teams") {
+    $("matrix-h").textContent = "How " + conf.name + " teams rank";
+    $("matrix-body").innerHTML = renderMatrix(DATA.sections.teams, conf);
+  }
+}
+
+function remember(key, value) { try { localStorage.setItem("hockey-stats-" + key, value); } catch (e) {} }
+function recall(key) { try { return localStorage.getItem("hockey-stats-" + key); } catch (e) { return null; } }
+
+function init() {
+  var conf = DATA.conference || { name: "Conference" };
+  $("scope-conf").textContent = conf.name + " only";
+  var tab = recall("tab"), scope = recall("scope");
+  if (tab === "skaters" || tab === "goalies" || tab === "teams") STATE.tab = tab;
+  if (scope === "all" || scope === "conf") STATE.scope = scope;
+  $("asof").textContent = (DATA.through ? "Through games " + fmtDate(DATA.through) + ". " : "") +
+    (DATA.generated_at ? "Updated " + fmtStamp(DATA.generated_at) + "." : "");
+  $("sources").innerHTML = DATA.source ? 'Source: <a href="' + esc(DATA.source) + '">NCAA.com Division I statistics</a>.' : "";
+  $("controls").hidden = false;
+  $("table-sec").hidden = false;
+  render();
+}
+
+if (typeof document !== "undefined" && typeof module === "undefined") {
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest ? e.target.closest("button") : null;
+    if (!b || !DATA) return;
+    if (b.hasAttribute("data-scope")) { STATE.scope = b.getAttribute("data-scope"); remember("scope", STATE.scope); }
+    else if (b.hasAttribute("data-tab")) { STATE.tab = b.getAttribute("data-tab"); remember("tab", STATE.tab); }
+    else if (b.hasAttribute("data-key")) { STATE.pick[STATE.tab] = b.getAttribute("data-key"); }
+    else return;
+    render();
+  });
+  fetch("stats.json", { cache: "no-cache" })
+    .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(function (d) { DATA = fromPublic(d); init(); })
+    .catch(function (err) {
+      $("asof").textContent = "Stats are not available yet. They appear here after the next scheduled update has run (" + err.message + ").";
+    });
+}
+if (typeof module !== "undefined") { module.exports = { renderTable: renderTable, renderMatrix: renderMatrix, renderChips: renderChips, fromPublic: fromPublic }; }
+</script>
+</body>
+</html>
