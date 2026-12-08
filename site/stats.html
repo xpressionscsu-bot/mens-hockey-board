@@ -291,8 +291,8 @@ function init() {
   var tab = recall("tab"), scope = recall("scope");
   if (tab === "skaters" || tab === "goalies" || tab === "teams") STATE.tab = tab;
   if (scope === "all" || scope === "conf") STATE.scope = scope;
-  $("asof").textContent = (DATA.through ? "Through games " + fmtDate(DATA.through) + ". " : "") +
-    (DATA.generated_at ? "Updated " + fmtStamp(DATA.generated_at) + "." : "");
+  $("asof").innerHTML = esc((DATA.through ? "Through games " + fmtDate(DATA.through) + ". " : "") +
+    (DATA.generated_at ? "Updated " + fmtStamp(DATA.generated_at) + "." : "")) + ' <a href="stats.json">View the JSON</a>.';
   $("sources").innerHTML = DATA.source ? 'Source: <a href="' + esc(DATA.source) + '">NCAA.com Division I statistics</a>.' : "";
   $("controls").hidden = false;
   $("table-sec").hidden = false;
