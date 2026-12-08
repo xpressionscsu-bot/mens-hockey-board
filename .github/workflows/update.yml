@@ -2,7 +2,7 @@ name: Update data and deploy site
 
 on:
   schedule:
-    - cron: "15 11 * * *"         # every day, about 6 AM Central: standings
+    - cron: "0 17 * * *"          # every day at 11 AM Central (17:00 UTC; winter time)
     - cron: "30 15,19,23 * * 1,2" # Monday and Tuesday afternoons: the weekly poll
   workflow_dispatch:               # Actions tab > Run workflow
   push:
@@ -20,9 +20,6 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -44,16 +41,21 @@ jobs:
           NCHC_URL: ${{ vars.NCHC_URL }}
         run: python scraper/scrape.py --out site/data.json
 
-      - name: Commit data.json if it changed
+      - name: Fetch player and team stats
+        continue-on-error: true
+        run: python scraper/scrape_stats.py --out site/stats.json
+
+      - name: Commit data files if they changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add site/data.json
+          if [ -f site/stats.json ]; then git add site/stats.json; fi
           if git diff --cached --quiet; then
-            echo "data.json unchanged"
+            echo "data files unchanged"
             exit 0
           fi
-          git commit -m "Update poll and standings"
+          git commit -m "Update poll, standings and stats"
           for attempt in 1 2 3 4 5; do
             git pull --rebase -X theirs origin main && git push && exit 0
             echo "Push failed (attempt $attempt), retrying..."
@@ -64,9 +66,17 @@ jobs:
 
       - uses: actions/configure-pages@v5
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
 
+  # Publishing is its own job so it only starts after the upload has fully finished.
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
