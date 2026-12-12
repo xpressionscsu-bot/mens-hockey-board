@@ -216,6 +216,35 @@
     "rows": [
       {
         "rank": 1,
+        "team": "North Dakota",
+        "conference": {
+          "gp": 9,
+          "pts": 21,
+          "w": 6,
+          "l": 1,
+          "t": 2,
+          "ow": 1,
+          "ol": 1,
+          "sw": 1,
+          "gf": 30,
+          "ga": 16,
+          "combined": "6-1-2 (1-1-1)",
+          "gf_ga": "30-16"
+        },
+        "overall": {
+          "gp": 18,
+          "w": 11,
+          "l": 5,
+          "t": 2,
+          "win_pct": 0.694,
+          "gf": 65,
+          "ga": 39,
+          "combined": "11-5-2",
+          "gf_ga": "65-39"
+        }
+      },
+      {
+        "rank": 2,
         "team": "Omaha",
         "conference": {
           "gp": 10,
@@ -232,102 +261,73 @@
           "gf_ga": "30-26"
         },
         "overall": {
-          "gp": 17,
-          "w": 10,
-          "l": 5,
-          "t": 2,
-          "win_pct": 0.676,
-          "gf": 54,
-          "ga": 44,
-          "combined": "10-5-2",
-          "gf_ga": "54-44"
-        }
-      },
-      {
-        "rank": 2,
-        "team": "North Dakota",
-        "conference": {
-          "gp": 8,
-          "pts": 19,
-          "w": 6,
-          "l": 1,
-          "t": 1,
-          "ow": 1,
-          "ol": 1,
-          "sw": 0,
-          "gf": 26,
-          "ga": 12,
-          "combined": "6-1-1 (1-1-0)",
-          "gf_ga": "26-12"
-        },
-        "overall": {
-          "gp": 17,
+          "gp": 18,
           "w": 11,
           "l": 5,
-          "t": 1,
-          "win_pct": 0.706,
-          "gf": 61,
-          "ga": 35,
-          "combined": "11-5-1",
-          "gf_ga": "61-35"
+          "t": 2,
+          "win_pct": 0.694,
+          "gf": 59,
+          "ga": 46,
+          "combined": "11-5-2",
+          "gf_ga": "59-46"
         }
       },
       {
         "rank": 3,
         "team": "Minnesota Duluth",
         "conference": {
-          "gp": 8,
-          "pts": 17,
+          "gp": 9,
+          "pts": 18,
           "w": 6,
           "l": 2,
-          "t": 0,
+          "t": 1,
           "ow": 1,
           "ol": 0,
           "sw": 0,
-          "gf": 25,
-          "ga": 13,
-          "combined": "6-2-0 (1-0-0)",
-          "gf_ga": "25-13"
+          "gf": 29,
+          "ga": 17,
+          "combined": "6-2-1 (1-0-0)",
+          "gf_ga": "29-17"
         },
         "overall": {
-          "gp": 18,
+          "gp": 19,
           "w": 12,
           "l": 4,
-          "t": 2,
-          "win_pct": 0.75,
-          "gf": 64,
-          "ga": 31,
-          "combined": "12-4-2",
-          "gf_ga": "64-31"
+          "t": 3,
+          "win_pct": 0.737,
+          "gf": 68,
+          "ga": 35,
+          "combined": "12-4-3",
+          "gf_ga": "68-35"
         }
       },
       {
         "rank": 4,
         "team": "Denver",
         "conference": {
-          "gp": 8,
-          "pts": 16,
+          "gp": 9,
+          "pts": 18,
           "w": 5,
           "l": 2,
-          "t": 1,
+          "t": 2,
           "ow": 2,
           "ol": 2,
-          "sw": 0,
-          "gf": 22,
-          "ga": 15,
-          "combined": "5-2-1 (2-2-0)",
-          "gf_ga": "22-15"
+          "sw": 1,
+          "gf": 25,
+          "ga": 18,
+          "combined": "5-2-2 (2-2-1)",
+          "gf_ga": "25-18"
         },
         "overall": {
-          "gp": 18,
+          "gp": 19,
           "w": 11,
           "l": 5,
-          "t": 2,
-          "win_pct": 0.75,
-          "gf": 63,
-          "ga": 40,
-          "combined": "11-5-2",
-          "gf_ga": "63-40"
+          "t": 3,
+          "win_pct": 0.737,
+          "gf": 66,
+          "ga": 43,
+          "combined": "11-5-3",
+          "gf_ga": "66-43"
         }
       },
       {
@@ -361,152 +361,152 @@
       },
       {
         "rank": 6,
-        "team": "Western Michigan",
-        "conference": {
-          "gp": 8,
-          "pts": 12,
-          "w": 4,
-          "l": 3,
-          "t": 1,
-          "ow": 2,
-          "ol": 0,
-          "sw": 1,
-          "gf": 24,
-          "ga": 22,
-          "combined": "4-3-1 (2-0-1)",
-          "gf_ga": "24-22"
-        },
-        "overall": {
-          "gp": 15,
-          "w": 10,
-          "l": 4,
-          "t": 1,
-          "win_pct": 0.7,
-          "gf": 64,
-          "ga": 33,
-          "combined": "10-4-1",
-          "gf_ga": "64-33"
-        }
-      },
-      {
-        "rank": 7,
         "team": "Colorado College",
         "conference": {
-          "gp": 8,
-          "pts": 10,
-          "w": 3,
+          "gp": 9,
+          "pts": 13,
+          "w": 4,
           "l": 5,
           "t": 0,
           "ow": 0,
           "ol": 1,
           "sw": 0,
-          "gf": 24,
+          "gf": 28,
           "ga": 28,
-          "combined": "3-5-0 (0-1-0)",
-          "gf_ga": "24-28"
+          "combined": "4-5-0 (0-1-0)",
+          "gf_ga": "28-28"
         },
         "overall": {
-          "gp": 18,
-          "w": 10,
+          "gp": 19,
+          "w": 11,
           "l": 7,
           "t": 1,
-          "win_pct": 0.611,
-          "gf": 59,
+          "win_pct": 0.632,
+          "gf": 63,
           "ga": 42,
-          "combined": "10-7-1",
-          "gf_ga": "59-42"
+          "combined": "11-7-1",
+          "gf_ga": "63-42"
+        }
+      },
+      {
+        "rank": 7,
+        "team": "Western Michigan",
+        "conference": {
+          "gp": 9,
+          "pts": 12,
+          "w": 4,
+          "l": 4,
+          "t": 1,
+          "ow": 2,
+          "ol": 0,
+          "sw": 1,
+          "gf": 25,
+          "ga": 26,
+          "combined": "4-4-1 (2-0-1)",
+          "gf_ga": "25-26"
+        },
+        "overall": {
+          "gp": 16,
+          "w": 10,
+          "l": 5,
+          "t": 1,
+          "win_pct": 0.656,
+          "gf": 65,
+          "ga": 37,
+          "combined": "10-5-1",
+          "gf_ga": "65-37"
         }
       },
       {
         "rank": 8,
-        "team": "St. Thomas",
-        "conference": {
-          "gp": 8,
-          "pts": 7,
-          "w": 2,
-          "l": 5,
-          "t": 1,
-          "ow": 1,
-          "ol": 0,
-          "sw": 1,
-          "gf": 18,
-          "ga": 23,
-          "combined": "2-5-1 (1-0-1)",
-          "gf_ga": "18-23"
-        },
-        "overall": {
-          "gp": 16,
-          "w": 7,
-          "l": 8,
-          "t": 1,
-          "win_pct": 0.469,
-          "gf": 42,
-          "ga": 44,
-          "combined": "7-8-1",
-          "gf_ga": "42-44"
-        }
-      },
-      {
-        "rank": 9,
         "team": "Arizona State",
         "conference": {
-          "gp": 8,
-          "pts": 5,
-          "w": 1,
+          "gp": 9,
+          "pts": 8,
+          "w": 2,
           "l": 7,
           "t": 0,
           "ow": 0,
           "ol": 2,
           "sw": 0,
-          "gf": 16,
-          "ga": 30,
-          "combined": "1-7-0 (0-2-0)",
-          "gf_ga": "16-30"
+          "gf": 20,
+          "ga": 31,
+          "combined": "2-7-0 (0-2-0)",
+          "gf_ga": "20-31"
         },
         "overall": {
-          "gp": 16,
-          "w": 7,
+          "gp": 17,
+          "w": 8,
           "l": 9,
           "t": 0,
-          "win_pct": 0.5,
-          "gf": 55,
-          "ga": 62,
-          "combined": "7-9-0",
-          "gf_ga": "55-62"
+          "win_pct": 0.529,
+          "gf": 59,
+          "ga": 63,
+          "combined": "8-9-0",
+          "gf_ga": "59-63"
+        }
+      },
+      {
+        "rank": 9,
+        "team": "St. Thomas",
+        "conference": {
+          "gp": 9,
+          "pts": 7,
+          "w": 2,
+          "l": 6,
+          "t": 1,
+          "ow": 1,
+          "ol": 0,
+          "sw": 1,
+          "gf": 18,
+          "ga": 27,
+          "combined": "2-6-1 (1-0-1)",
+          "gf_ga": "18-27"
+        },
+        "overall": {
+          "gp": 17,
+          "w": 7,
+          "l": 9,
+          "t": 1,
+          "win_pct": 0.441,
+          "gf": 42,
+          "ga": 48,
+          "combined": "7-9-1",
+          "gf_ga": "42-48"
         }
       },
       {
         "rank": 10,
         "team": "St. Cloud State",
         "conference": {
-          "gp": 8,
-          "pts": 4,
+          "gp": 9,
+          "pts": 5,
           "w": 1,
           "l": 6,
-          "t": 1,
+          "t": 2,
           "ow": 0,
           "ol": 0,
           "sw": 0,
-          "gf": 12,
-          "ga": 27,
-          "combined": "1-6-1 (0-0-0)",
-          "gf_ga": "12-27"
+          "gf": 15,
+          "ga": 30,
+          "combined": "1-6-2 (0-0-0)",
+          "gf_ga": "15-30"
         },
         "overall": {
-          "gp": 15,
+          "gp": 16,
           "w": 4,
           "l": 10,
-          "t": 1,
-          "win_pct": 0.4,
-          "gf": 30,
-          "ga": 47,
-          "combined": "4-10-1",
-          "gf_ga": "30-47"
+          "t": 2,
+          "win_pct": 0.406,
+          "gf": 33,
+          "ga": 50,
+          "combined": "4-10-2",
+          "gf_ga": "33-50"
         }
       }
     ],
     "status": "ok",
-    "updated_at": "2026-12-11T08:20:20+00:00"
+    "updated_at": "2026-12-12T08:34:36+00:00"
   },
-  "generated_at": "2026-12-11T08:20:20+00:00"
+  "generated_at": "2026-12-12T08:34:36+00:00"
 }
