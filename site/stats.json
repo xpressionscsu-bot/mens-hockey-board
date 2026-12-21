@@ -2,9 +2,9 @@
   "league": "NCHC",
   "sport": "icehockey-men",
   "source": "https://www.ncaa.com/stats/icehockey-men/d1/current/individual",
-  "through": "2026-12-18",
+  "through": "2026-12-20",
   "status": "ok",
-  "generated_at": "2026-12-19T20:01:35+00:00",
+  "generated_at": "2026-12-21T22:42:34+00:00",
   "conference_name": "NCHC",
   "conference_teams": [
     "Arizona State",
@@ -95,11 +95,11 @@
             "name": "Hank Cleaves",
             "team": "Dartmouth",
             "cl": "Jr.",
-            "ind_games": "12",
-            "goals": "5",
+            "ind_games": "13",
+            "goals": "6",
             "assists": "16",
-            "points": "21",
-            "avg": "1.75",
+            "points": "22",
+            "avg": "1.69",
             "conference": null,
             "school": null
           },
@@ -134,20 +134,6 @@
           {
             "rank": "6",
             "rank_number": 6,
-            "name": "Hayden Stavroff",
-            "team": "Dartmouth",
-            "cl": "Jr.",
-            "ind_games": "13",
-            "goals": "6",
-            "assists": "13",
-            "points": "19",
-            "avg": "1.46",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "7",
-            "rank_number": 7,
             "name": "Logan Sawyer",
             "team": "Providence",
             "cl": "Jr.",
@@ -160,8 +146,8 @@
             "school": null
           },
           {
-            "rank": "T8",
-            "rank_number": 8,
+            "rank": "T7",
+            "rank_number": 7,
             "name": "Dean Letourneau",
             "team": "Boston College",
             "cl": "Jr.",
@@ -174,8 +160,8 @@
             "school": null
           },
           {
-            "rank": "T8",
-            "rank_number": 8,
+            "rank": "T7",
+            "rank_number": 7,
             "name": "Antonin Verreault",
             "team": "Quinnipiac",
             "cl": "So.",
@@ -188,8 +174,8 @@
             "school": null
           },
           {
-            "rank": "10",
-            "rank_number": 10,
+            "rank": "9",
+            "rank_number": 9,
             "name": "Amine Hajibi",
             "team": "Northeastern",
             "cl": "So.",
@@ -198,6 +184,20 @@
             "assists": "13",
             "points": "22",
             "avg": "1.38",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "10",
+            "rank_number": 10,
+            "name": "Hayden Stavroff",
+            "team": "Dartmouth",
+            "cl": "Jr.",
+            "ind_games": "14",
+            "goals": "6",
+            "assists": "13",
+            "points": "19",
+            "avg": "1.36",
             "conference": null,
             "school": null
           },
@@ -230,36 +230,8 @@
             "school": null
           },
           {
-            "rank": "T13",
+            "rank": "13",
             "rank_number": 13,
-            "name": "CJ Foley",
-            "team": "Dartmouth",
-            "cl": "Sr.",
-            "ind_games": "13",
-            "goals": "4",
-            "assists": "13",
-            "points": "17",
-            "avg": "1.31",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "T13",
-            "rank_number": 13,
-            "name": "Nikita Nikora",
-            "team": "Dartmouth",
-            "cl": "Sr.",
-            "ind_games": "13",
-            "goals": "5",
-            "assists": "12",
-            "points": "17",
-            "avg": "1.31",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "15",
-            "rank_number": 15,
             "name": "Zam Plante",
             "team": "Minn. Duluth",
             "cl": "Jr.",
@@ -273,8 +245,8 @@
             "conference_rank": "1"
           },
           {
-            "rank": "16",
-            "rank_number": 16,
+            "rank": "14",
+            "rank_number": 14,
             "name": "John Mustard",
             "team": "Providence",
             "cl": "Jr.",
@@ -287,8 +259,8 @@
             "school": null
           },
           {
-            "rank": "17",
-            "rank_number": 17,
+            "rank": "15",
+            "rank_number": 15,
             "name": "Malcolm Spence",
             "team": "Michigan",
             "cl": "So.",
@@ -301,8 +273,8 @@
             "school": null
           },
           {
-            "rank": "T18",
-            "rank_number": 18,
+            "rank": "T16",
+            "rank_number": 16,
             "name": "Evan Jardine",
             "team": "Ohio St.",
             "cl": "Fr.",
@@ -315,8 +287,8 @@
             "school": null
           },
           {
-            "rank": "T18",
-            "rank_number": 18,
+            "rank": "T16",
+            "rank_number": 16,
             "name": "Rainers Rullers",
             "team": "Rensselaer",
             "cl": "Jr.",
@@ -325,6 +297,34 @@
             "assists": "11",
             "points": "22",
             "avg": "1.22",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "T18",
+            "rank_number": 18,
+            "name": "CJ Foley",
+            "team": "Dartmouth",
+            "cl": "Sr.",
+            "ind_games": "14",
+            "goals": "4",
+            "assists": "13",
+            "points": "17",
+            "avg": "1.21",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "T18",
+            "rank_number": 18,
+            "name": "Nikita Nikora",
+            "team": "Dartmouth",
+            "cl": "Sr.",
+            "ind_games": "14",
+            "goals": "5",
+            "assists": "12",
+            "points": "17",
+            "avg": "1.21",
             "conference": null,
             "school": null
           },
@@ -513,18 +513,6 @@
           {
             "rank": "6",
             "rank_number": 6,
-            "name": "Drew Stewart",
-            "team": "Dartmouth",
-            "cl": "Fr.",
-            "ind_games": "13",
-            "goals": "9",
-            "avg": ".69",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "7",
-            "rank_number": 7,
             "name": "Anthony Romani",
             "team": "Michigan St.",
             "cl": "So.",
@@ -535,14 +523,26 @@
             "school": null
           },
           {
-            "rank": "8",
-            "rank_number": 8,
+            "rank": "7",
+            "rank_number": 7,
             "name": "Nick Pierre",
             "team": "Merrimack",
             "cl": "Jr.",
             "ind_games": "18",
             "goals": "12",
             "avg": ".67",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "8",
+            "rank_number": 8,
+            "name": "Leonid Bulgakov",
+            "team": "Augustana (SD)",
+            "cl": "So.",
+            "ind_games": "20",
+            "goals": "13",
+            "avg": ".65",
             "conference": null,
             "school": null
           },
@@ -573,11 +573,11 @@
           {
             "rank": "11",
             "rank_number": 11,
-            "name": "Sam LeDrew",
-            "team": "St. Lawrence",
-            "cl": "So.",
-            "ind_games": "11",
-            "goals": "7",
+            "name": "Drew Stewart",
+            "team": "Dartmouth",
+            "cl": "Fr.",
+            "ind_games": "14",
+            "goals": "9",
             "avg": ".64",
             "conference": null,
             "school": null
@@ -585,12 +585,12 @@
           {
             "rank": "12",
             "rank_number": 12,
-            "name": "Leonid Bulgakov",
-            "team": "Augustana (SD)",
+            "name": "Sam LeDrew",
+            "team": "St. Lawrence",
             "cl": "So.",
-            "ind_games": "19",
-            "goals": "12",
-            "avg": ".63",
+            "ind_games": "11",
+            "goals": "7",
+            "avg": ".64",
             "conference": null,
             "school": null
           },
@@ -731,9 +731,9 @@
           {
             "rank": "T23",
             "rank_number": 23,
-            "name": "Jack Ivey",
-            "team": "Army West Point",
-            "cl": "Jr.",
+            "name": "Jacob Mathieu",
+            "team": "Northeastern",
+            "cl": "So.",
             "ind_games": "16",
             "goals": "9",
             "avg": ".56",
@@ -741,13 +741,13 @@
             "school": null
           },
           {
-            "rank": "T23",
-            "rank_number": 23,
-            "name": "Jacob Mathieu",
-            "team": "Northeastern",
-            "cl": "So.",
-            "ind_games": "16",
-            "goals": "9",
+            "rank": "T25",
+            "rank_number": 25,
+            "name": "Luc Bydal",
+            "team": "LIU",
+            "cl": "Fr.",
+            "ind_games": "18",
+            "goals": "10",
             "avg": ".56",
             "conference": null,
             "school": null
@@ -802,24 +802,24 @@
           {
             "rank": "2",
             "rank_number": 2,
-            "name": "Hank Cleaves",
-            "team": "Dartmouth",
-            "cl": "Jr.",
-            "ind_games": "12",
-            "assists": "16",
-            "avg": "1.33",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "3",
-            "rank_number": 3,
             "name": "Ronan O'Donnell",
             "team": "Yale",
             "cl": "Jr.",
             "ind_games": "10",
             "assists": "13",
             "avg": "1.30",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "3",
+            "rank_number": 3,
+            "name": "Hank Cleaves",
+            "team": "Dartmouth",
+            "cl": "Jr.",
+            "ind_games": "13",
+            "assists": "16",
+            "avg": "1.23",
             "conference": null,
             "school": null
           },
@@ -911,18 +911,6 @@
           {
             "rank": "T10",
             "rank_number": 10,
-            "name": "CJ Foley",
-            "team": "Dartmouth",
-            "cl": "Sr.",
-            "ind_games": "13",
-            "assists": "13",
-            "avg": "1.00",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "T10",
-            "rank_number": 10,
             "name": "Kai Greaves",
             "team": "Princeton",
             "cl": "Jr.",
@@ -945,20 +933,8 @@
             "school": null
           },
           {
-            "rank": "T10",
-            "rank_number": 10,
-            "name": "Hayden Stavroff",
-            "team": "Dartmouth",
-            "cl": "Jr.",
-            "ind_games": "13",
-            "assists": "13",
-            "avg": "1.00",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "T15",
-            "rank_number": 15,
+            "rank": "T13",
+            "rank_number": 13,
             "name": "Evan Jardine",
             "team": "Ohio St.",
             "cl": "Fr.",
@@ -969,8 +945,8 @@
             "school": null
           },
           {
-            "rank": "T15",
-            "rank_number": 15,
+            "rank": "T13",
+            "rank_number": 13,
             "name": "Gavin Morrissey",
             "team": "Wisconsin",
             "cl": "Jr.",
@@ -981,20 +957,32 @@
             "school": null
           },
           {
-            "rank": "17",
-            "rank_number": 17,
-            "name": "Nikita Nikora",
+            "rank": "T15",
+            "rank_number": 15,
+            "name": "CJ Foley",
             "team": "Dartmouth",
             "cl": "Sr.",
-            "ind_games": "13",
-            "assists": "12",
-            "avg": ".92",
+            "ind_games": "14",
+            "assists": "13",
+            "avg": ".93",
             "conference": null,
             "school": null
           },
           {
-            "rank": "T18",
-            "rank_number": 18,
+            "rank": "T15",
+            "rank_number": 15,
+            "name": "Hayden Stavroff",
+            "team": "Dartmouth",
+            "cl": "Jr.",
+            "ind_games": "14",
+            "assists": "13",
+            "avg": ".93",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "T17",
+            "rank_number": 17,
             "name": "Jayson Shaugabay",
             "team": "Minn. Duluth",
             "cl": "Jr.",
@@ -1006,8 +994,8 @@
             "conference_rank": "2"
           },
           {
-            "rank": "T18",
-            "rank_number": 18,
+            "rank": "T17",
+            "rank_number": 17,
             "name": "Xavier Villeneuve",
             "team": "Boston U.",
             "cl": "Fr.",
@@ -1018,8 +1006,8 @@
             "school": null
           },
           {
-            "rank": "T20",
-            "rank_number": 20,
+            "rank": "T19",
+            "rank_number": 19,
             "name": "Jonas Woo",
             "team": "Arizona St.",
             "cl": "Fr.",
@@ -1031,8 +1019,8 @@
             "conference_rank": "3"
           },
           {
-            "rank": "T20",
-            "rank_number": 20,
+            "rank": "T19",
+            "rank_number": 19,
             "name": "Benjamin Yurchuk",
             "team": "Rensselaer",
             "cl": "Fr.",
@@ -1043,8 +1031,8 @@
             "school": null
           },
           {
-            "rank": "T22",
-            "rank_number": 22,
+            "rank": "T21",
+            "rank_number": 21,
             "name": "Owen Baumgartner",
             "team": "Augustana (SD)",
             "cl": "Sr.",
@@ -1055,8 +1043,8 @@
             "school": null
           },
           {
-            "rank": "T22",
-            "rank_number": 22,
+            "rank": "T21",
+            "rank_number": 21,
             "name": "Jayden Perron",
             "team": "Michigan",
             "cl": "Sr.",
@@ -1067,8 +1055,8 @@
             "school": null
           },
           {
-            "rank": "T24",
-            "rank_number": 24,
+            "rank": "T23",
+            "rank_number": 23,
             "name": "Miguel Marques",
             "team": "Northeastern",
             "cl": "So.",
@@ -1079,14 +1067,26 @@
             "school": null
           },
           {
-            "rank": "T24",
-            "rank_number": 24,
+            "rank": "T23",
+            "rank_number": 23,
             "name": "Giacomo Martino",
             "team": "Northeastern",
             "cl": "So.",
             "ind_games": "16",
             "assists": "14",
             "avg": ".88",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "25",
+            "rank_number": 25,
+            "name": "Nikita Nikora",
+            "team": "Dartmouth",
+            "cl": "Sr.",
+            "ind_games": "14",
+            "assists": "12",
+            "avg": ".86",
             "conference": null,
             "school": null
           }
@@ -1177,8 +1177,19 @@
             "school": null
           },
           {
-            "rank": "T6",
-            "rank_number": 6,
+            "rank": "T3",
+            "rank_number": 3,
+            "name": "Leonid Bulgakov",
+            "team": "Augustana (SD)",
+            "cl": "So.",
+            "ind_games": "20",
+            "ppg": "6",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "T7",
+            "rank_number": 7,
             "name": "Casper Nassen",
             "team": "Lake Superior St.",
             "cl": "Jr.",
@@ -1188,8 +1199,8 @@
             "school": null
           },
           {
-            "rank": "T6",
-            "rank_number": 6,
+            "rank": "T7",
+            "rank_number": 7,
             "name": "Bruno Idzan",
             "team": "Wisconsin",
             "cl": "So.",
@@ -1199,8 +1210,8 @@
             "school": null
           },
           {
-            "rank": "T6",
-            "rank_number": 6,
+            "rank": "T7",
+            "rank_number": 7,
             "name": "Justin Poirier",
             "team": "Penn St.",
             "cl": "So.",
@@ -1210,8 +1221,8 @@
             "school": null
           },
           {
-            "rank": "T6",
-            "rank_number": 6,
+            "rank": "T7",
+            "rank_number": 7,
             "name": "Rainers Rullers",
             "team": "Rensselaer",
             "cl": "Jr.",
@@ -1221,8 +1232,8 @@
             "school": null
           },
           {
-            "rank": "T6",
-            "rank_number": 6,
+            "rank": "T7",
+            "rank_number": 7,
             "name": "Evan Werner",
             "team": "Notre Dame",
             "cl": "Sr.",
@@ -1232,19 +1243,8 @@
             "school": null
           },
           {
-            "rank": "T6",
-            "rank_number": 6,
-            "name": "Leonid Bulgakov",
-            "team": "Augustana (SD)",
-            "cl": "So.",
-            "ind_games": "19",
-            "ppg": "5",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "T6",
-            "rank_number": 6,
+            "rank": "T7",
+            "rank_number": 7,
             "name": "Noah Morneau",
             "team": "Bowling Green",
             "cl": "So.",
@@ -1254,8 +1254,8 @@
             "school": null
           },
           {
-            "rank": "T6",
-            "rank_number": 6,
+            "rank": "T7",
+            "rank_number": 7,
             "name": "Daxon Rudolph",
             "team": "Denver",
             "cl": "Fr.",
@@ -1282,7 +1282,7 @@
             "name": "Hank Cleaves",
             "team": "Dartmouth",
             "cl": "Jr.",
-            "ind_games": "12",
+            "ind_games": "13",
             "ppg": "4",
             "conference": null,
             "school": null
@@ -1293,7 +1293,7 @@
             "name": "CJ Foley",
             "team": "Dartmouth",
             "cl": "Sr.",
-            "ind_games": "13",
+            "ind_games": "14",
             "ppg": "4",
             "conference": null,
             "school": null
@@ -1369,17 +1369,6 @@
           {
             "rank": "T14",
             "rank_number": 14,
-            "name": "Cedrick Guindon",
-            "team": "Vermont",
-            "cl": "So.",
-            "ind_games": "18",
-            "ppg": "4",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "T14",
-            "rank_number": 14,
             "name": "Owen Kim",
             "team": "Holy Cross",
             "cl": "Jr.",
@@ -1394,6 +1383,17 @@
             "name": "Jeremy Loranger",
             "team": "UConn",
             "cl": "So.",
+            "ind_games": "18",
+            "ppg": "4",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "T14",
+            "rank_number": 14,
+            "name": "Joey Muldowney",
+            "team": "UConn",
+            "cl": "Sr.",
             "ind_games": "18",
             "ppg": "4",
             "conference": null,
@@ -1436,7 +1436,7 @@
             "name": "Drew Stewart",
             "team": "Dartmouth",
             "cl": "Fr.",
-            "ind_games": "13",
+            "ind_games": "14",
             "gwg": "5",
             "conference": null,
             "school": null
@@ -1490,17 +1490,6 @@
           {
             "rank": "T5",
             "rank_number": 5,
-            "name": "Nils Forselius",
-            "team": "Army West Point",
-            "cl": "Jr.",
-            "ind_games": "16",
-            "gwg": "3",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "T5",
-            "rank_number": 5,
             "name": "Remi Gelinas",
             "team": "Clarkson",
             "cl": "So.",
@@ -1516,6 +1505,17 @@
             "team": "Michigan St.",
             "cl": "So.",
             "ind_games": "16",
+            "gwg": "3",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "T5",
+            "rank_number": 5,
+            "name": "Nils Forselius",
+            "team": "Army West Point",
+            "cl": "Jr.",
+            "ind_games": "17",
             "gwg": "3",
             "conference": null,
             "school": null
@@ -1635,17 +1635,6 @@
           {
             "rank": "T5",
             "rank_number": 5,
-            "name": "Nace Langus",
-            "team": "Augustana (SD)",
-            "cl": "Jr.",
-            "ind_games": "19",
-            "gwg": "3",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "T5",
-            "rank_number": 5,
             "name": "Noah Morneau",
             "team": "Bowling Green",
             "cl": "So.",
@@ -1677,8 +1666,30 @@
             "school": null
           },
           {
-            "rank": "T23",
-            "rank_number": 23,
+            "rank": "T5",
+            "rank_number": 5,
+            "name": "Leonid Bulgakov",
+            "team": "Augustana (SD)",
+            "cl": "So.",
+            "ind_games": "20",
+            "gwg": "3",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "T5",
+            "rank_number": 5,
+            "name": "Nace Langus",
+            "team": "Augustana (SD)",
+            "cl": "Jr.",
+            "ind_games": "20",
+            "gwg": "3",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "T24",
+            "rank_number": 24,
             "name": "Aidan Park",
             "team": "Michigan",
             "cl": "So.",
@@ -1688,21 +1699,10 @@
             "school": null
           },
           {
-            "rank": "T23",
-            "rank_number": 23,
+            "rank": "T24",
+            "rank_number": 24,
             "name": "Jan Gaspar",
             "team": "Bentley",
-            "cl": "So.",
-            "ind_games": "11",
-            "gwg": "2",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "T23",
-            "rank_number": 23,
-            "name": "Sam LeDrew",
-            "team": "St. Lawrence",
             "cl": "So.",
             "ind_games": "11",
             "gwg": "2",
@@ -1798,18 +1798,6 @@
           {
             "rank": "5",
             "rank_number": 5,
-            "name": "Emmett Croteau",
-            "team": "Dartmouth",
-            "cl": "Sr.",
-            "ga": "15",
-            "saves": "211",
-            "pct": ".934",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "6",
-            "rank_number": 6,
             "name": "Christian Kirsch",
             "team": "Quinnipiac",
             "cl": "Fr.",
@@ -1820,8 +1808,8 @@
             "school": null
           },
           {
-            "rank": "7",
-            "rank_number": 7,
+            "rank": "6",
+            "rank_number": 6,
             "name": "Oliver Auyeung-Ashton",
             "team": "Northern Mich.",
             "cl": "So.",
@@ -1832,8 +1820,8 @@
             "school": null
           },
           {
-            "rank": "8",
-            "rank_number": 8,
+            "rank": "7",
+            "rank_number": 7,
             "name": "Joshua Ravensbergen",
             "team": "Michigan St.",
             "cl": "Fr.",
@@ -1844,8 +1832,8 @@
             "school": null
           },
           {
-            "rank": "9",
-            "rank_number": 9,
+            "rank": "8",
+            "rank_number": 8,
             "name": "Arthur Smith",
             "team": "Princeton",
             "cl": "Sr.",
@@ -1856,13 +1844,25 @@
             "school": null
           },
           {
-            "rank": "10",
-            "rank_number": 10,
+            "rank": "9",
+            "rank_number": 9,
             "name": "Daniel Hauser",
             "team": "Wisconsin",
             "cl": "So.",
             "ga": "11",
             "saves": "145",
+            "pct": ".929",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "10",
+            "rank_number": 10,
+            "name": "Emmett Croteau",
+            "team": "Dartmouth",
+            "cl": "Sr.",
+            "ga": "17",
+            "saves": "224",
             "pct": ".929",
             "conference": null,
             "school": null
@@ -1882,18 +1882,6 @@
           {
             "rank": "12",
             "rank_number": 12,
-            "name": "Mathis Langevin",
-            "team": "Augustana (SD)",
-            "cl": "So.",
-            "ga": "33",
-            "saves": "427",
-            "pct": ".928",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "13",
-            "rank_number": 13,
             "name": "Lukas Swedin",
             "team": "Bentley",
             "cl": "Sr.",
@@ -1904,8 +1892,8 @@
             "school": null
           },
           {
-            "rank": "14",
-            "rank_number": 14,
+            "rank": "13",
+            "rank_number": 13,
             "name": "William Lacelle",
             "team": "Omaha",
             "cl": "Fr.",
@@ -1915,6 +1903,18 @@
             "conference": "NCHC",
             "school": "Omaha",
             "conference_rank": "2"
+          },
+          {
+            "rank": "14",
+            "rank_number": 14,
+            "name": "Mathis Langevin",
+            "team": "Augustana (SD)",
+            "cl": "So.",
+            "ga": "36",
+            "saves": "456",
+            "pct": ".927",
+            "conference": null,
+            "school": null
           },
           {
             "rank": "15",
@@ -1993,18 +1993,6 @@
           {
             "rank": "21",
             "rank_number": 21,
-            "name": "Jacob Oster",
-            "team": "Vermont",
-            "cl": "So.",
-            "ga": "29",
-            "saves": "349",
-            "pct": ".923",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "22",
-            "rank_number": 22,
             "name": "Luca Di Pasquo",
             "team": "Minnesota",
             "cl": "Sr.",
@@ -2015,8 +2003,8 @@
             "school": null
           },
           {
-            "rank": "23",
-            "rank_number": 23,
+            "rank": "22",
+            "rank_number": 22,
             "name": "Charlie Schenkel",
             "team": "Robert Morris",
             "cl": "So.",
@@ -2027,8 +2015,8 @@
             "school": null
           },
           {
-            "rank": "24",
-            "rank_number": 24,
+            "rank": "23",
+            "rank_number": 23,
             "name": "Nate Krawchuk",
             "team": "Rensselaer",
             "cl": "So.",
@@ -2039,14 +2027,27 @@
             "school": null
           },
           {
+            "rank": "24",
+            "rank_number": 24,
+            "name": "Caleb Heil",
+            "team": "North Dakota",
+            "cl": "Fr.",
+            "ga": "15",
+            "saves": "172",
+            "pct": ".920",
+            "conference": "NCHC",
+            "school": "North Dakota",
+            "conference_rank": "5"
+          },
+          {
             "rank": "25",
             "rank_number": 25,
             "name": "JJ Cataldo",
             "team": "Army West Point",
             "cl": "Jr.",
-            "ga": "30",
-            "saves": "348",
-            "pct": ".921",
+            "ga": "34",
+            "saves": "383",
+            "pct": ".918",
             "conference": null,
             "school": null
           }
@@ -2088,24 +2089,24 @@
           {
             "rank": "1",
             "rank_number": 1,
-            "name": "Emmett Croteau",
-            "team": "Dartmouth",
-            "cl": "Sr.",
-            "goalie_mins": "653",
-            "ga": "15",
-            "gaavg": "1.376",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "2",
-            "rank_number": 2,
             "name": "Alexis Cournoyer",
             "team": "Wisconsin",
             "cl": "So.",
             "goalie_mins": "640",
             "ga": "15",
             "gaavg": "1.405",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "2",
+            "rank_number": 2,
+            "name": "Emmett Croteau",
+            "team": "Dartmouth",
+            "cl": "Sr.",
+            "goalie_mins": "713",
+            "ga": "17",
+            "gaavg": "1.429",
             "conference": null,
             "school": null
           },
@@ -2174,18 +2175,6 @@
           {
             "rank": "8",
             "rank_number": 8,
-            "name": "Mathis Langevin",
-            "team": "Augustana (SD)",
-            "cl": "So.",
-            "goalie_mins": "1141",
-            "ga": "33",
-            "gaavg": "1.735",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "9",
-            "rank_number": 9,
             "name": "Christian Kirsch",
             "team": "Quinnipiac",
             "cl": "Fr.",
@@ -2196,32 +2185,20 @@
             "school": null
           },
           {
+            "rank": "9",
+            "rank_number": 9,
+            "name": "Mathis Langevin",
+            "team": "Augustana (SD)",
+            "cl": "So.",
+            "goalie_mins": "1201",
+            "ga": "36",
+            "gaavg": "1.798",
+            "conference": null,
+            "school": null
+          },
+          {
             "rank": "10",
             "rank_number": 10,
-            "name": "JJ Cataldo",
-            "team": "Army West Point",
-            "cl": "Jr.",
-            "goalie_mins": "949",
-            "ga": "30",
-            "gaavg": "1.895",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "11",
-            "rank_number": 11,
-            "name": "Albin Boija",
-            "team": "Maine",
-            "cl": "Sr.",
-            "goalie_mins": "948",
-            "ga": "30",
-            "gaavg": "1.897",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "12",
-            "rank_number": 12,
             "name": "Johnny Hicks",
             "team": "Denver",
             "cl": "So.",
@@ -2233,8 +2210,8 @@
             "conference_rank": "3"
           },
           {
-            "rank": "13",
-            "rank_number": 13,
+            "rank": "11",
+            "rank_number": 11,
             "name": "Raythan Robbins",
             "team": "Bemidji St.",
             "cl": "Sr.",
@@ -2245,8 +2222,8 @@
             "school": null
           },
           {
-            "rank": "14",
-            "rank_number": 14,
+            "rank": "12",
+            "rank_number": 12,
             "name": "Arthur Smith",
             "team": "Princeton",
             "cl": "Sr.",
@@ -2257,8 +2234,8 @@
             "school": null
           },
           {
-            "rank": "15",
-            "rank_number": 15,
+            "rank": "13",
+            "rank_number": 13,
             "name": "Quentin Miller",
             "team": "Western Mich.",
             "cl": "So.",
@@ -2268,6 +2245,30 @@
             "conference": "NCHC",
             "school": "Western Michigan",
             "conference_rank": "4"
+          },
+          {
+            "rank": "14",
+            "rank_number": 14,
+            "name": "JJ Cataldo",
+            "team": "Army West Point",
+            "cl": "Jr.",
+            "goalie_mins": "1014",
+            "ga": "34",
+            "gaavg": "2.010",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "15",
+            "rank_number": 15,
+            "name": "Albin Boija",
+            "team": "Maine",
+            "cl": "Sr.",
+            "goalie_mins": "1012",
+            "ga": "34",
+            "gaavg": "2.015",
+            "conference": null,
+            "school": null
           },
           {
             "rank": "16",
@@ -2284,18 +2285,6 @@
           {
             "rank": "17",
             "rank_number": 17,
-            "name": "Jacob Oster",
-            "team": "Vermont",
-            "cl": "So.",
-            "goalie_mins": "851",
-            "ga": "29",
-            "gaavg": "2.044",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "18",
-            "rank_number": 18,
             "name": "Jackson Unger",
             "team": "Colorado Col.",
             "cl": "So.",
@@ -2307,8 +2296,8 @@
             "conference_rank": "5"
           },
           {
-            "rank": "19",
-            "rank_number": 19,
+            "rank": "18",
+            "rank_number": 18,
             "name": "Lukas Swedin",
             "team": "Bentley",
             "cl": "Sr.",
@@ -2319,8 +2308,8 @@
             "school": null
           },
           {
-            "rank": "20",
-            "rank_number": 20,
+            "rank": "19",
+            "rank_number": 19,
             "name": "Mathis Rousseau",
             "team": "Cornell",
             "cl": "So.",
@@ -2331,14 +2320,26 @@
             "school": null
           },
           {
-            "rank": "21",
-            "rank_number": 21,
+            "rank": "20",
+            "rank_number": 20,
             "name": "Lassi Lehti",
             "team": "Minnesota St.",
             "cl": "Sr.",
             "goalie_mins": "954",
             "ga": "34",
             "gaavg": "2.137",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "21",
+            "rank_number": 21,
+            "name": "Jacob Oster",
+            "team": "Vermont",
+            "cl": "So.",
+            "goalie_mins": "910",
+            "ga": "33",
+            "gaavg": "2.175",
             "conference": null,
             "school": null
           },
@@ -2455,6 +2456,19 @@
           {
             "rank": "2",
             "rank_number": 2,
+            "name": "Emmett Croteau",
+            "team": "Dartmouth",
+            "cl": "Sr.",
+            "goalie_won": "10",
+            "goalie_loss": "1",
+            "goalie_tied": "1",
+            "pct": ".875",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "3",
+            "rank_number": 3,
             "name": "Jack Parsons",
             "team": "Providence",
             "cl": "So.",
@@ -2466,28 +2480,15 @@
             "school": null
           },
           {
-            "rank": "3",
-            "rank_number": 3,
-            "name": "Emmett Croteau",
-            "team": "Dartmouth",
-            "cl": "Sr.",
-            "goalie_won": "9",
-            "goalie_loss": "1",
-            "goalie_tied": "1",
-            "pct": ".864",
-            "conference": null,
-            "school": null
-          },
-          {
             "rank": "4",
             "rank_number": 4,
             "name": "Mathis Langevin",
             "team": "Augustana (SD)",
             "cl": "So.",
-            "goalie_won": "14",
+            "goalie_won": "15",
             "goalie_loss": "2",
             "goalie_tied": "3",
-            "pct": ".816",
+            "pct": ".825",
             "conference": null,
             "school": null
           },
@@ -2606,8 +2607,8 @@
             "cl": "Jr.",
             "goalie_won": "11",
             "goalie_loss": "5",
-            "goalie_tied": "0",
-            "pct": ".688",
+            "goalie_tied": "1",
+            "pct": ".676",
             "conference": null,
             "school": null
           },
@@ -2825,9 +2826,9 @@
             "rank": "3",
             "rank_number": 3,
             "team": "Dartmouth",
-            "gm": "13",
-            "goals": "59",
-            "avg": "4.54",
+            "gm": "14",
+            "goals": "63",
+            "avg": "4.50",
             "conference": null,
             "school": null
           },
@@ -2894,8 +2895,18 @@
             "conference_rank": "2"
           },
           {
-            "rank": "T10",
+            "rank": "10",
             "rank_number": 10,
+            "team": "Augustana (SD)",
+            "gm": "20",
+            "goals": "71",
+            "avg": "3.55",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "T11",
+            "rank_number": 11,
             "team": "Boston U.",
             "gm": "20",
             "goals": "70",
@@ -2904,8 +2915,8 @@
             "school": null
           },
           {
-            "rank": "T10",
-            "rank_number": 10,
+            "rank": "T11",
+            "rank_number": 11,
             "team": "Minn. Duluth",
             "gm": "20",
             "goals": "70",
@@ -2915,8 +2926,8 @@
             "conference_rank": "3"
           },
           {
-            "rank": "T10",
-            "rank_number": 10,
+            "rank": "T11",
+            "rank_number": 11,
             "team": "Northeastern",
             "gm": "16",
             "goals": "56",
@@ -2925,18 +2936,8 @@
             "school": null
           },
           {
-            "rank": "T13",
-            "rank_number": 13,
-            "team": "Augustana (SD)",
-            "gm": "19",
-            "goals": "66",
-            "avg": "3.47",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "T13",
-            "rank_number": 13,
+            "rank": "14",
+            "rank_number": 14,
             "team": "North Dakota",
             "gm": "19",
             "goals": "66",
@@ -3019,8 +3020,18 @@
             "school": null
           },
           {
-            "rank": "T22",
+            "rank": "22",
             "rank_number": 22,
+            "team": "Army West Point",
+            "gm": "17",
+            "goals": "53",
+            "avg": "3.12",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "T23",
+            "rank_number": 23,
             "team": "Miami (OH)",
             "gm": "18",
             "goals": "56",
@@ -3030,8 +3041,8 @@
             "conference_rank": "8"
           },
           {
-            "rank": "T22",
-            "rank_number": 22,
+            "rank": "T23",
+            "rank_number": 23,
             "team": "Ohio St.",
             "gm": "18",
             "goals": "56",
@@ -3040,18 +3051,8 @@
             "school": null
           },
           {
-            "rank": "T24",
-            "rank_number": 24,
-            "team": "Army West Point",
-            "gm": "16",
-            "goals": "49",
-            "avg": "3.06",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "T24",
-            "rank_number": 24,
+            "rank": "25",
+            "rank_number": 25,
             "team": "Michigan St.",
             "gm": "16",
             "goals": "49",
@@ -3343,6 +3344,16 @@
           {
             "rank": "54",
             "rank_number": 54,
+            "team": "Alas. Fairbanks",
+            "gm": "20",
+            "goals": "46",
+            "avg": "2.30",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "55",
+            "rank_number": 55,
             "team": "Air Force",
             "gm": "18",
             "goals": "41",
@@ -3351,41 +3362,31 @@
             "school": null
           },
           {
-            "rank": "55",
-            "rank_number": 55,
-            "team": "Alas. Fairbanks",
+            "rank": "T56",
+            "rank_number": 56,
+            "team": "Maine",
             "gm": "19",
-            "goals": "43",
-            "avg": "2.26",
+            "goals": "41",
+            "avg": "2.16",
             "conference": null,
             "school": null
           },
           {
-            "rank": "56",
+            "rank": "T56",
             "rank_number": 56,
             "team": "Vermont",
-            "gm": "18",
-            "goals": "39",
-            "avg": "2.17",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "57",
-            "rank_number": 57,
-            "team": "Stonehill",
-            "gm": "17",
-            "goals": "35",
-            "avg": "2.06",
+            "gm": "19",
+            "goals": "41",
+            "avg": "2.16",
             "conference": null,
             "school": null
           },
           {
             "rank": "58",
             "rank_number": 58,
-            "team": "Maine",
-            "gm": "18",
-            "goals": "37",
+            "team": "Stonehill",
+            "gm": "17",
+            "goals": "35",
             "avg": "2.06",
             "conference": null,
             "school": null
@@ -3472,9 +3473,9 @@
             "rank": "2",
             "rank_number": 2,
             "team": "Dartmouth",
-            "gm": "13",
-            "opp_goals": "21",
-            "avg": "1.62",
+            "gm": "14",
+            "opp_goals": "23",
+            "avg": "1.64",
             "conference": null,
             "school": null
           },
@@ -3491,16 +3492,6 @@
           {
             "rank": "4",
             "rank_number": 4,
-            "team": "Augustana (SD)",
-            "gm": "19",
-            "opp_goals": "34",
-            "avg": "1.79",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "5",
-            "rank_number": 5,
             "team": "Minn. Duluth",
             "gm": "20",
             "opp_goals": "36",
@@ -3510,8 +3501,8 @@
             "conference_rank": "1"
           },
           {
-            "rank": "6",
-            "rank_number": 6,
+            "rank": "5",
+            "rank_number": 5,
             "team": "Providence",
             "gm": "16",
             "opp_goals": "29",
@@ -3520,18 +3511,18 @@
             "school": null
           },
           {
-            "rank": "7",
-            "rank_number": 7,
-            "team": "Army West Point",
-            "gm": "16",
-            "opp_goals": "33",
-            "avg": "2.06",
+            "rank": "6",
+            "rank_number": 6,
+            "team": "Augustana (SD)",
+            "gm": "20",
+            "opp_goals": "37",
+            "avg": "1.85",
             "conference": null,
             "school": null
           },
           {
-            "rank": "8",
-            "rank_number": 8,
+            "rank": "7",
+            "rank_number": 7,
             "team": "Denver",
             "gm": "20",
             "opp_goals": "43",
@@ -3541,8 +3532,8 @@
             "conference_rank": "2"
           },
           {
-            "rank": "9",
-            "rank_number": 9,
+            "rank": "8",
+            "rank_number": 8,
             "team": "North Dakota",
             "gm": "19",
             "opp_goals": "41",
@@ -3552,8 +3543,8 @@
             "conference_rank": "3"
           },
           {
-            "rank": "T10",
-            "rank_number": 10,
+            "rank": "9",
+            "rank_number": 9,
             "team": "Princeton",
             "gm": "12",
             "opp_goals": "26",
@@ -3562,28 +3553,18 @@
             "school": null
           },
           {
-            "rank": "T10",
+            "rank": "10",
             "rank_number": 10,
-            "team": "Vermont",
-            "gm": "18",
-            "opp_goals": "39",
-            "avg": "2.17",
+            "team": "Army West Point",
+            "gm": "17",
+            "opp_goals": "37",
+            "avg": "2.18",
             "conference": null,
             "school": null
           },
           {
-            "rank": "T12",
-            "rank_number": 12,
-            "team": "Maine",
-            "gm": "18",
-            "opp_goals": "40",
-            "avg": "2.22",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "T12",
-            "rank_number": 12,
+            "rank": "11",
+            "rank_number": 11,
             "team": "Miami (OH)",
             "gm": "18",
             "opp_goals": "40",
@@ -3593,8 +3574,8 @@
             "conference_rank": "4"
           },
           {
-            "rank": "14",
-            "rank_number": 14,
+            "rank": "12",
+            "rank_number": 12,
             "team": "Western Mich.",
             "gm": "17",
             "opp_goals": "38",
@@ -3604,8 +3585,8 @@
             "conference_rank": "5"
           },
           {
-            "rank": "15",
-            "rank_number": 15,
+            "rank": "13",
+            "rank_number": 13,
             "team": "Colorado Col.",
             "gm": "20",
             "opp_goals": "45",
@@ -3615,12 +3596,32 @@
             "conference_rank": "6"
           },
           {
-            "rank": "16",
-            "rank_number": 16,
+            "rank": "14",
+            "rank_number": 14,
+            "team": "Vermont",
+            "gm": "19",
+            "opp_goals": "43",
+            "avg": "2.26",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "15",
+            "rank_number": 15,
             "team": "Quinnipiac",
             "gm": "17",
             "opp_goals": "39",
             "avg": "2.29",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "16",
+            "rank_number": 16,
+            "team": "Maine",
+            "gm": "19",
+            "opp_goals": "44",
+            "avg": "2.32",
             "conference": null,
             "school": null
           },
@@ -3769,16 +3770,6 @@
           {
             "rank": "31",
             "rank_number": 31,
-            "team": "Alas. Fairbanks",
-            "gm": "19",
-            "opp_goals": "58",
-            "avg": "3.05",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "32",
-            "rank_number": 32,
             "team": "Merrimack",
             "gm": "18",
             "opp_goals": "55",
@@ -3787,8 +3778,8 @@
             "school": null
           },
           {
-            "rank": "33",
-            "rank_number": 33,
+            "rank": "32",
+            "rank_number": 32,
             "team": "Clarkson",
             "gm": "16",
             "opp_goals": "49",
@@ -3797,8 +3788,8 @@
             "school": null
           },
           {
-            "rank": "T34",
-            "rank_number": 34,
+            "rank": "T33",
+            "rank_number": 33,
             "team": "Boston U.",
             "gm": "20",
             "opp_goals": "62",
@@ -3807,8 +3798,8 @@
             "school": null
           },
           {
-            "rank": "T34",
-            "rank_number": 34,
+            "rank": "T33",
+            "rank_number": 33,
             "team": "Yale",
             "gm": "10",
             "opp_goals": "31",
@@ -3817,8 +3808,8 @@
             "school": null
           },
           {
-            "rank": "36",
-            "rank_number": 36,
+            "rank": "35",
+            "rank_number": 35,
             "team": "Minnesota",
             "gm": "18",
             "opp_goals": "56",
@@ -3827,8 +3818,18 @@
             "school": null
           },
           {
-            "rank": "37",
-            "rank_number": 37,
+            "rank": "T36",
+            "rank_number": 36,
+            "team": "Alas. Fairbanks",
+            "gm": "20",
+            "opp_goals": "63",
+            "avg": "3.15",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "T36",
+            "rank_number": 36,
             "team": "Bemidji St.",
             "gm": "20",
             "opp_goals": "63",
@@ -4123,10 +4124,10 @@
             "rank": "1",
             "rank_number": 1,
             "team": "Dartmouth",
-            "gm": "13",
-            "goals": "59",
-            "opp_goals": "21",
-            "margin": "2.92",
+            "gm": "14",
+            "goals": "63",
+            "opp_goals": "23",
+            "margin": "2.86",
             "conference": null,
             "school": null
           },
@@ -4175,7 +4176,18 @@
             "school": null
           },
           {
-            "rank": "6",
+            "rank": "T6",
+            "rank_number": 6,
+            "team": "Augustana (SD)",
+            "gm": "20",
+            "goals": "71",
+            "opp_goals": "37",
+            "margin": "1.70",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "T6",
             "rank_number": 6,
             "team": "Minn. Duluth",
             "gm": "20",
@@ -4185,17 +4197,6 @@
             "conference": "NCHC",
             "school": "Minnesota Duluth",
             "conference_rank": "1"
-          },
-          {
-            "rank": "7",
-            "rank_number": 7,
-            "team": "Augustana (SD)",
-            "gm": "19",
-            "goals": "66",
-            "opp_goals": "34",
-            "margin": "1.68",
-            "conference": null,
-            "school": null
           },
           {
             "rank": "8",
@@ -4256,18 +4257,7 @@
             "school": null
           },
           {
-            "rank": "T13",
-            "rank_number": 13,
-            "team": "Army West Point",
-            "gm": "16",
-            "goals": "49",
-            "opp_goals": "33",
-            "margin": "1.00",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "T13",
+            "rank": "13",
             "rank_number": 13,
             "team": "Colorado Col.",
             "gm": "20",
@@ -4277,6 +4267,17 @@
             "conference": "NCHC",
             "school": "Colorado College",
             "conference_rank": "5"
+          },
+          {
+            "rank": "14",
+            "rank_number": 14,
+            "team": "Army West Point",
+            "gm": "17",
+            "goals": "53",
+            "opp_goals": "37",
+            "margin": ".94",
+            "conference": null,
+            "school": null
           },
           {
             "rank": "15",
@@ -4402,7 +4403,7 @@
             "school": null
           },
           {
-            "rank": "T26",
+            "rank": "26",
             "rank_number": 26,
             "team": "Sacred Heart",
             "gm": "17",
@@ -4413,24 +4414,24 @@
             "school": null
           },
           {
-            "rank": "T26",
-            "rank_number": 26,
-            "team": "Vermont",
+            "rank": "27",
+            "rank_number": 27,
+            "team": "Minnesota",
             "gm": "18",
-            "goals": "39",
-            "opp_goals": "39",
-            "margin": ".00",
+            "goals": "55",
+            "opp_goals": "56",
+            "margin": "-0.06",
             "conference": null,
             "school": null
           },
           {
             "rank": "28",
             "rank_number": 28,
-            "team": "Minnesota",
-            "gm": "18",
-            "goals": "55",
-            "opp_goals": "56",
-            "margin": "-0.06",
+            "team": "Vermont",
+            "gm": "19",
+            "goals": "41",
+            "opp_goals": "43",
+            "margin": "-0.11",
             "conference": null,
             "school": null
           },
@@ -4460,10 +4461,10 @@
             "rank": "31",
             "rank_number": 31,
             "team": "Maine",
-            "gm": "18",
-            "goals": "37",
-            "opp_goals": "40",
-            "margin": "-0.17",
+            "gm": "19",
+            "goals": "41",
+            "opp_goals": "44",
+            "margin": "-0.16",
             "conference": null,
             "school": null
           },
@@ -4591,18 +4592,7 @@
             "school": null
           },
           {
-            "rank": "T43",
-            "rank_number": 43,
-            "team": "Alas. Fairbanks",
-            "gm": "19",
-            "goals": "43",
-            "opp_goals": "58",
-            "margin": "-0.79",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "T43",
+            "rank": "43",
             "rank_number": 43,
             "team": "Massachusetts",
             "gm": "19",
@@ -4613,8 +4603,8 @@
             "school": null
           },
           {
-            "rank": "T45",
-            "rank_number": 45,
+            "rank": "T44",
+            "rank_number": 44,
             "team": "Colgate",
             "gm": "18",
             "goals": "46",
@@ -4624,13 +4614,24 @@
             "school": null
           },
           {
-            "rank": "T45",
-            "rank_number": 45,
+            "rank": "T44",
+            "rank_number": 44,
             "team": "Notre Dame",
             "gm": "18",
             "goals": "53",
             "opp_goals": "68",
             "margin": "-0.83",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "46",
+            "rank_number": 46,
+            "team": "Alas. Fairbanks",
+            "gm": "20",
+            "goals": "46",
+            "opp_goals": "63",
+            "margin": "-0.85",
             "conference": null,
             "school": null
           },
@@ -4842,9 +4843,9 @@
             "rank": "1",
             "rank_number": 1,
             "team": "Dartmouth",
-            "ppg": "19",
-            "ppa": "54",
-            "pct": ".352",
+            "ppg": "21",
+            "ppa": "58",
+            "pct": ".362",
             "conference": null,
             "school": null
           },
@@ -5086,16 +5087,6 @@
           {
             "rank": "25",
             "rank_number": 25,
-            "team": "Army West Point",
-            "ppg": "9",
-            "ppa": "44",
-            "pct": ".205",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "26",
-            "rank_number": 26,
             "team": "UMass Lowell",
             "ppg": "12",
             "ppa": "59",
@@ -5104,8 +5095,8 @@
             "school": null
           },
           {
-            "rank": "27",
-            "rank_number": 27,
+            "rank": "26",
+            "rank_number": 26,
             "team": "Providence",
             "ppg": "13",
             "ppa": "64",
@@ -5114,8 +5105,18 @@
             "school": null
           },
           {
-            "rank": "28",
-            "rank_number": 28,
+            "rank": "T27",
+            "rank_number": 27,
+            "team": "Alas. Fairbanks",
+            "ppg": "13",
+            "ppa": "65",
+            "pct": ".200",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "T27",
+            "rank_number": 27,
             "team": "Merrimack",
             "ppg": "11",
             "ppa": "55",
@@ -5145,7 +5146,17 @@
             "conference_rank": "6"
           },
           {
-            "rank": "31",
+            "rank": "T31",
+            "rank_number": 31,
+            "team": "Army West Point",
+            "ppg": "9",
+            "ppa": "46",
+            "pct": ".196",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "T31",
             "rank_number": 31,
             "team": "St. Cloud St.",
             "ppg": "9",
@@ -5156,8 +5167,8 @@
             "conference_rank": "7"
           },
           {
-            "rank": "32",
-            "rank_number": 32,
+            "rank": "33",
+            "rank_number": 33,
             "team": "Western Mich.",
             "ppg": "14",
             "ppa": "72",
@@ -5167,22 +5178,12 @@
             "conference_rank": "8"
           },
           {
-            "rank": "33",
-            "rank_number": 33,
+            "rank": "34",
+            "rank_number": 34,
             "team": "Massachusetts",
             "ppg": "13",
             "ppa": "67",
             "pct": ".194",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "34",
-            "rank_number": 34,
-            "team": "Alas. Fairbanks",
-            "ppg": "12",
-            "ppa": "63",
-            "pct": ".190",
             "conference": null,
             "school": null
           },
@@ -5197,7 +5198,7 @@
             "school": null
           },
           {
-            "rank": "T36",
+            "rank": "36",
             "rank_number": 36,
             "team": "Northern Mich.",
             "ppg": "11",
@@ -5207,21 +5208,21 @@
             "school": null
           },
           {
-            "rank": "T36",
-            "rank_number": 36,
-            "team": "Vermont",
-            "ppg": "11",
-            "ppa": "59",
-            "pct": ".186",
+            "rank": "37",
+            "rank_number": 37,
+            "team": "Sacred Heart",
+            "ppg": "10",
+            "ppa": "54",
+            "pct": ".185",
             "conference": null,
             "school": null
           },
           {
             "rank": "38",
             "rank_number": 38,
-            "team": "Sacred Heart",
-            "ppg": "10",
-            "ppa": "54",
+            "team": "Augustana (SD)",
+            "ppg": "12",
+            "ppa": "65",
             "pct": ".185",
             "conference": null,
             "school": null
@@ -5248,7 +5249,7 @@
             "school": null
           },
           {
-            "rank": "41",
+            "rank": "T41",
             "rank_number": 41,
             "team": "Rensselaer",
             "ppg": "10",
@@ -5258,12 +5259,12 @@
             "school": null
           },
           {
-            "rank": "42",
-            "rank_number": 42,
-            "team": "Augustana (SD)",
-            "ppg": "11",
-            "ppa": "62",
-            "pct": ".177",
+            "rank": "T41",
+            "rank_number": 41,
+            "team": "Vermont",
+            "ppg": "12",
+            "ppa": "66",
+            "pct": ".182",
             "conference": null,
             "school": null
           },
@@ -5363,8 +5364,8 @@
             "rank_number": 52,
             "team": "Maine",
             "ppg": "9",
-            "ppa": "61",
-            "pct": ".148",
+            "ppa": "66",
+            "pct": ".136",
             "conference": null,
             "school": null
           },
@@ -5498,20 +5499,20 @@
           {
             "rank": "1",
             "rank_number": 1,
-            "team": "Dartmouth",
+            "team": "Cornell",
             "opp_ppg": "2",
-            "opp_pp_att": "41",
-            "pct": ".951",
+            "opp_pp_att": "35",
+            "pct": ".943",
             "conference": null,
             "school": null
           },
           {
             "rank": "2",
             "rank_number": 2,
-            "team": "Cornell",
-            "opp_ppg": "2",
-            "opp_pp_att": "35",
-            "pct": ".943",
+            "team": "Dartmouth",
+            "opp_ppg": "3",
+            "opp_pp_att": "48",
+            "pct": ".938",
             "conference": null,
             "school": null
           },
@@ -5581,6 +5582,16 @@
           {
             "rank": "9",
             "rank_number": 9,
+            "team": "Army West Point",
+            "opp_ppg": "6",
+            "opp_pp_att": "49",
+            "pct": ".878",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "10",
+            "rank_number": 10,
             "team": "Minnesota St.",
             "opp_ppg": "8",
             "opp_pp_att": "62",
@@ -5589,8 +5600,8 @@
             "school": null
           },
           {
-            "rank": "10",
-            "rank_number": 10,
+            "rank": "11",
+            "rank_number": 11,
             "team": "Providence",
             "opp_ppg": "7",
             "opp_pp_att": "53",
@@ -5599,28 +5610,8 @@
             "school": null
           },
           {
-            "rank": "T11",
-            "rank_number": 11,
-            "team": "Army West Point",
-            "opp_ppg": "6",
-            "opp_pp_att": "44",
-            "pct": ".864",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "T11",
-            "rank_number": 11,
-            "team": "Vermont",
-            "opp_ppg": "6",
-            "opp_pp_att": "44",
-            "pct": ".864",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "13",
-            "rank_number": 13,
+            "rank": "12",
+            "rank_number": 12,
             "team": "Miami (OH)",
             "opp_ppg": "10",
             "opp_pp_att": "72",
@@ -5630,8 +5621,8 @@
             "conference_rank": "4"
           },
           {
-            "rank": "14",
-            "rank_number": 14,
+            "rank": "13",
+            "rank_number": 13,
             "team": "Clarkson",
             "opp_ppg": "8",
             "opp_pp_att": "57",
@@ -5640,8 +5631,8 @@
             "school": null
           },
           {
-            "rank": "15",
-            "rank_number": 15,
+            "rank": "14",
+            "rank_number": 14,
             "team": "North Dakota",
             "opp_ppg": "7",
             "opp_pp_att": "48",
@@ -5651,8 +5642,8 @@
             "conference_rank": "5"
           },
           {
-            "rank": "16",
-            "rank_number": 16,
+            "rank": "15",
+            "rank_number": 15,
             "team": "Quinnipiac",
             "opp_ppg": "10",
             "opp_pp_att": "68",
@@ -5661,8 +5652,8 @@
             "school": null
           },
           {
-            "rank": "17",
-            "rank_number": 17,
+            "rank": "16",
+            "rank_number": 16,
             "team": "Niagara",
             "opp_ppg": "12",
             "opp_pp_att": "81",
@@ -5671,8 +5662,8 @@
             "school": null
           },
           {
-            "rank": "18",
-            "rank_number": 18,
+            "rank": "17",
+            "rank_number": 17,
             "team": "Robert Morris",
             "opp_ppg": "10",
             "opp_pp_att": "62",
@@ -5681,8 +5672,8 @@
             "school": null
           },
           {
-            "rank": "19",
-            "rank_number": 19,
+            "rank": "18",
+            "rank_number": 18,
             "team": "Colorado Col.",
             "opp_ppg": "11",
             "opp_pp_att": "68",
@@ -5690,6 +5681,16 @@
             "conference": "NCHC",
             "school": "Colorado College",
             "conference_rank": "6"
+          },
+          {
+            "rank": "19",
+            "rank_number": 19,
+            "team": "Vermont",
+            "opp_ppg": "8",
+            "opp_pp_att": "48",
+            "pct": ".833",
+            "conference": null,
+            "school": null
           },
           {
             "rank": "20",
@@ -5704,10 +5705,10 @@
           {
             "rank": "21",
             "rank_number": 21,
-            "team": "Augustana (SD)",
-            "opp_ppg": "8",
-            "opp_pp_att": "46",
-            "pct": ".826",
+            "team": "Maine",
+            "opp_ppg": "9",
+            "opp_pp_att": "51",
+            "pct": ".824",
             "conference": null,
             "school": null
           },
@@ -5724,16 +5725,6 @@
           {
             "rank": "23",
             "rank_number": 23,
-            "team": "Maine",
-            "opp_ppg": "9",
-            "opp_pp_att": "49",
-            "pct": ".816",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "24",
-            "rank_number": 24,
             "team": "Bowling Green",
             "opp_ppg": "12",
             "opp_pp_att": "65",
@@ -5742,8 +5733,8 @@
             "school": null
           },
           {
-            "rank": "25",
-            "rank_number": 25,
+            "rank": "24",
+            "rank_number": 24,
             "team": "Brown",
             "opp_ppg": "8",
             "opp_pp_att": "43",
@@ -5752,8 +5743,18 @@
             "school": null
           },
           {
-            "rank": "26",
-            "rank_number": 26,
+            "rank": "T25",
+            "rank_number": 25,
+            "team": "Augustana (SD)",
+            "opp_ppg": "9",
+            "opp_pp_att": "48",
+            "pct": ".812",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "T25",
+            "rank_number": 25,
             "team": "Yale",
             "opp_ppg": "6",
             "opp_pp_att": "32",
@@ -5764,16 +5765,6 @@
           {
             "rank": "27",
             "rank_number": 27,
-            "team": "Alas. Fairbanks",
-            "opp_ppg": "15",
-            "opp_pp_att": "79",
-            "pct": ".810",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "28",
-            "rank_number": 28,
             "team": "Omaha",
             "opp_ppg": "12",
             "opp_pp_att": "63",
@@ -5781,6 +5772,16 @@
             "conference": "NCHC",
             "school": "Omaha",
             "conference_rank": "7"
+          },
+          {
+            "rank": "28",
+            "rank_number": 28,
+            "team": "Alas. Fairbanks",
+            "opp_ppg": "16",
+            "opp_pp_att": "82",
+            "pct": ".805",
+            "conference": null,
+            "school": null
           },
           {
             "rank": "29",
@@ -6256,9 +6257,9 @@
             "rank": "11",
             "rank_number": 11,
             "team": "Alas. Fairbanks",
-            "gm": "19",
-            "tm_pen_min": "249",
-            "avg": "13.11",
+            "gm": "20",
+            "tm_pen_min": "257",
+            "avg": "12.85",
             "conference": null,
             "school": null
           },
@@ -6437,6 +6438,16 @@
           {
             "rank": "29",
             "rank_number": 29,
+            "team": "Dartmouth",
+            "gm": "14",
+            "tm_pen_min": "146",
+            "avg": "10.43",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "30",
+            "rank_number": 30,
             "team": "Canisius",
             "gm": "18",
             "tm_pen_min": "186",
@@ -6445,8 +6456,8 @@
             "school": null
           },
           {
-            "rank": "30",
-            "rank_number": 30,
+            "rank": "31",
+            "rank_number": 31,
             "team": "St. Thomas (MN)",
             "gm": "18",
             "tm_pen_min": "183",
@@ -6454,16 +6465,6 @@
             "conference": "NCHC",
             "school": "St. Thomas",
             "conference_rank": "3"
-          },
-          {
-            "rank": "31",
-            "rank_number": 31,
-            "team": "Dartmouth",
-            "gm": "13",
-            "tm_pen_min": "132",
-            "avg": "10.15",
-            "conference": null,
-            "school": null
           },
           {
             "rank": "32",
@@ -6509,6 +6510,16 @@
           {
             "rank": "36",
             "rank_number": 36,
+            "team": "Army West Point",
+            "gm": "17",
+            "tm_pen_min": "161",
+            "avg": "9.47",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "37",
+            "rank_number": 37,
             "team": "Colorado Col.",
             "gm": "20",
             "tm_pen_min": "189",
@@ -6516,16 +6527,6 @@
             "conference": "NCHC",
             "school": "Colorado College",
             "conference_rank": "5"
-          },
-          {
-            "rank": "37",
-            "rank_number": 37,
-            "team": "Army West Point",
-            "gm": "16",
-            "tm_pen_min": "151",
-            "avg": "9.44",
-            "conference": null,
-            "school": null
           },
           {
             "rank": "38",
@@ -6671,18 +6672,8 @@
             "school": null
           },
           {
-            "rank": "52",
+            "rank": "T52",
             "rank_number": 52,
-            "team": "Augustana (SD)",
-            "gm": "19",
-            "tm_pen_min": "151",
-            "avg": "7.95",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "T53",
-            "rank_number": 53,
             "team": "St. Cloud St.",
             "gm": "18",
             "tm_pen_min": "143",
@@ -6692,12 +6683,22 @@
             "conference_rank": "9"
           },
           {
-            "rank": "T53",
-            "rank_number": 53,
+            "rank": "T52",
+            "rank_number": 52,
             "team": "UConn",
             "gm": "18",
             "tm_pen_min": "143",
             "avg": "7.94",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "54",
+            "rank_number": 54,
+            "team": "Augustana (SD)",
+            "gm": "20",
+            "tm_pen_min": "157",
+            "avg": "7.85",
             "conference": null,
             "school": null
           },
@@ -6742,17 +6743,7 @@
             "school": null
           },
           {
-            "rank": "T59",
-            "rank_number": 59,
-            "team": "Maine",
-            "gm": "18",
-            "tm_pen_min": "128",
-            "avg": "7.11",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "T59",
+            "rank": "59",
             "rank_number": 59,
             "team": "Michigan Tech",
             "gm": "18",
@@ -6762,12 +6753,22 @@
             "school": null
           },
           {
+            "rank": "60",
+            "rank_number": 60,
+            "team": "Maine",
+            "gm": "19",
+            "tm_pen_min": "132",
+            "avg": "6.95",
+            "conference": null,
+            "school": null
+          },
+          {
             "rank": "61",
             "rank_number": 61,
             "team": "Vermont",
-            "gm": "18",
-            "tm_pen_min": "123",
-            "avg": "6.83",
+            "gm": "19",
+            "tm_pen_min": "131",
+            "avg": "6.89",
             "conference": null,
             "school": null
           },
@@ -7085,21 +7086,21 @@
           {
             "rank": "25",
             "rank_number": 25,
-            "team": "Maine",
-            "gm": "18",
-            "fo_won": "536",
-            "fo_lost": "523",
-            "pct": ".506",
+            "team": "Dartmouth",
+            "gm": "14",
+            "fo_won": "421",
+            "fo_lost": "409",
+            "pct": ".507",
             "conference": null,
             "school": null
           },
           {
             "rank": "26",
             "rank_number": 26,
-            "team": "UMass Lowell",
-            "gm": "17",
-            "fo_won": "490",
-            "fo_lost": "481",
+            "team": "Maine",
+            "gm": "19",
+            "fo_won": "566",
+            "fo_lost": "555",
             "pct": ".505",
             "conference": null,
             "school": null
@@ -7107,11 +7108,11 @@
           {
             "rank": "27",
             "rank_number": 27,
-            "team": "Dartmouth",
-            "gm": "13",
-            "fo_won": "390",
-            "fo_lost": "384",
-            "pct": ".504",
+            "team": "UMass Lowell",
+            "gm": "17",
+            "fo_won": "490",
+            "fo_lost": "481",
+            "pct": ".505",
             "conference": null,
             "school": null
           },
@@ -7186,17 +7187,6 @@
           {
             "rank": "34",
             "rank_number": 34,
-            "team": "Augustana (SD)",
-            "gm": "19",
-            "fo_won": "504",
-            "fo_lost": "524",
-            "pct": ".490",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "35",
-            "rank_number": 35,
             "team": "Holy Cross",
             "gm": "19",
             "fo_won": "540",
@@ -7206,8 +7196,8 @@
             "school": null
           },
           {
-            "rank": "36",
-            "rank_number": 36,
+            "rank": "35",
+            "rank_number": 35,
             "team": "Massachusetts",
             "gm": "19",
             "fo_won": "591",
@@ -7217,8 +7207,8 @@
             "school": null
           },
           {
-            "rank": "37",
-            "rank_number": 37,
+            "rank": "36",
+            "rank_number": 36,
             "team": "Harvard",
             "gm": "12",
             "fo_won": "354",
@@ -7228,8 +7218,8 @@
             "school": null
           },
           {
-            "rank": "38",
-            "rank_number": 38,
+            "rank": "37",
+            "rank_number": 37,
             "team": "Boston U.",
             "gm": "20",
             "fo_won": "549",
@@ -7239,8 +7229,8 @@
             "school": null
           },
           {
-            "rank": "39",
-            "rank_number": 39,
+            "rank": "38",
+            "rank_number": 38,
             "team": "Miami (OH)",
             "gm": "18",
             "fo_won": "519",
@@ -7251,8 +7241,8 @@
             "conference_rank": "8"
           },
           {
-            "rank": "40",
-            "rank_number": 40,
+            "rank": "39",
+            "rank_number": 39,
             "team": "Yale",
             "gm": "10",
             "fo_won": "304",
@@ -7262,13 +7252,24 @@
             "school": null
           },
           {
-            "rank": "41",
-            "rank_number": 41,
+            "rank": "40",
+            "rank_number": 40,
             "team": "Northern Mich.",
             "gm": "18",
             "fo_won": "493",
             "fo_lost": "523",
             "pct": ".485",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "41",
+            "rank_number": 41,
+            "team": "Augustana (SD)",
+            "gm": "20",
+            "fo_won": "526",
+            "fo_lost": "564",
+            "pct": ".483",
             "conference": null,
             "school": null
           },
@@ -7320,6 +7321,17 @@
           {
             "rank": "46",
             "rank_number": 46,
+            "team": "Alas. Fairbanks",
+            "gm": "20",
+            "fo_won": "543",
+            "fo_lost": "595",
+            "pct": ".477",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "47",
+            "rank_number": 47,
             "team": "Bemidji St.",
             "gm": "20",
             "fo_won": "571",
@@ -7329,8 +7341,8 @@
             "school": null
           },
           {
-            "rank": "47",
-            "rank_number": 47,
+            "rank": "48",
+            "rank_number": 48,
             "team": "Minnesota St.",
             "gm": "20",
             "fo_won": "566",
@@ -7340,8 +7352,19 @@
             "school": null
           },
           {
-            "rank": "48",
-            "rank_number": 48,
+            "rank": "49",
+            "rank_number": 49,
+            "team": "Army West Point",
+            "gm": "17",
+            "fo_won": "465",
+            "fo_lost": "520",
+            "pct": ".472",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "50",
+            "rank_number": 50,
             "team": "Minn. Duluth",
             "gm": "20",
             "fo_won": "563",
@@ -7352,35 +7375,13 @@
             "conference_rank": "10"
           },
           {
-            "rank": "49",
-            "rank_number": 49,
+            "rank": "51",
+            "rank_number": 51,
             "team": "Boston College",
             "gm": "17",
             "fo_won": "469",
             "fo_lost": "530",
             "pct": ".469",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "50",
-            "rank_number": 50,
-            "team": "Army West Point",
-            "gm": "16",
-            "fo_won": "433",
-            "fo_lost": "490",
-            "pct": ".469",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "51",
-            "rank_number": 51,
-            "team": "Alas. Fairbanks",
-            "gm": "19",
-            "fo_won": "503",
-            "fo_lost": "573",
-            "pct": ".467",
             "conference": null,
             "school": null
           },
@@ -7409,10 +7410,10 @@
           {
             "rank": "54",
             "rank_number": 54,
-            "team": "Vermont",
-            "gm": "18",
-            "fo_won": "436",
-            "fo_lost": "503",
+            "team": "Lake Superior St.",
+            "gm": "16",
+            "fo_won": "468",
+            "fo_lost": "540",
             "pct": ".464",
             "conference": null,
             "school": null
@@ -7420,11 +7421,11 @@
           {
             "rank": "55",
             "rank_number": 55,
-            "team": "Lake Superior St.",
-            "gm": "16",
-            "fo_won": "468",
-            "fo_lost": "540",
-            "pct": ".464",
+            "team": "Vermont",
+            "gm": "19",
+            "fo_won": "461",
+            "fo_lost": "534",
+            "pct": ".463",
             "conference": null,
             "school": null
           },
@@ -7540,10 +7541,10 @@
             "rank": "1",
             "rank_number": 1,
             "team": "Dartmouth",
-            "goalie_won": "11",
+            "goalie_won": "12",
             "goalie_loss": "1",
             "goalie_tied": "1",
-            "pct": ".885",
+            "pct": ".893",
             "conference": null,
             "school": null
           },
@@ -7573,10 +7574,10 @@
             "rank": "4",
             "rank_number": 4,
             "team": "Augustana (SD)",
-            "goalie_won": "14",
+            "goalie_won": "15",
             "goalie_loss": "2",
             "goalie_tied": "3",
-            "pct": ".816",
+            "pct": ".825",
             "conference": null,
             "school": null
           },
@@ -7631,8 +7632,8 @@
             "team": "Army West Point",
             "goalie_won": "11",
             "goalie_loss": "5",
-            "goalie_tied": "0",
-            "pct": ".688",
+            "goalie_tied": "1",
+            "pct": ".676",
             "conference": null,
             "school": null
           },
@@ -7777,17 +7778,6 @@
           {
             "rank": "22",
             "rank_number": 22,
-            "team": "Vermont",
-            "goalie_won": "9",
-            "goalie_loss": "7",
-            "goalie_tied": "2",
-            "pct": ".556",
-            "conference": null,
-            "school": null
-          },
-          {
-            "rank": "23",
-            "rank_number": 23,
             "team": "Niagara",
             "goalie_won": "10",
             "goalie_loss": "8",
@@ -7797,8 +7787,8 @@
             "school": null
           },
           {
-            "rank": "T24",
-            "rank_number": 24,
+            "rank": "T23",
+            "rank_number": 23,
             "team": "Harvard",
             "goalie_won": "6",
             "goalie_loss": "5",
@@ -7808,8 +7798,8 @@
             "school": null
           },
           {
-            "rank": "T24",
-            "rank_number": 24,
+            "rank": "T23",
+            "rank_number": 23,
             "team": "Princeton",
             "goalie_won": "6",
             "goalie_loss": "5",
@@ -7819,8 +7809,8 @@
             "school": null
           },
           {
-            "rank": "26",
-            "rank_number": 26,
+            "rank": "25",
+            "rank_number": 25,
             "team": "Sacred Heart",
             "goalie_won": "9",
             "goalie_loss": "8",
@@ -7830,8 +7820,8 @@
             "school": null
           },
           {
-            "rank": "T27",
-            "rank_number": 27,
+            "rank": "T26",
+            "rank_number": 26,
             "team": "Minnesota",
             "goalie_won": "8",
             "goalie_loss": "7",
@@ -7841,13 +7831,24 @@
             "school": null
           },
           {
-            "rank": "T27",
-            "rank_number": 27,
+            "rank": "T26",
+            "rank_number": 26,
             "team": "Notre Dame",
             "goalie_won": "9",
             "goalie_loss": "8",
             "goalie_tied": "1",
             "pct": ".528",
+            "conference": null,
+            "school": null
+          },
+          {
+            "rank": "28",
+            "rank_number": 28,
+            "team": "Vermont",
+            "goalie_won": "9",
+            "goalie_loss": "8",
+            "goalie_tied": "2",
+            "pct": ".526",
             "conference": null,
             "school": null
           },
@@ -7988,10 +7989,10 @@
           {
             "rank": "T41",
             "rank_number": 41,
-            "team": "Alas. Fairbanks",
-            "goalie_won": "8",
-            "goalie_loss": "11",
-            "goalie_tied": "0",
+            "team": "Maine",
+            "goalie_won": "7",
+            "goalie_loss": "10",
+            "goalie_tied": "2",
             "pct": ".421",
             "conference": null,
             "school": null
@@ -8010,11 +8011,11 @@
           {
             "rank": "43",
             "rank_number": 43,
-            "team": "Maine",
-            "goalie_won": "7",
-            "goalie_loss": "10",
-            "goalie_tied": "1",
-            "pct": ".417",
+            "team": "Alas. Fairbanks",
+            "goalie_won": "8",
+            "goalie_loss": "12",
+            "goalie_tied": "0",
+            "pct": ".400",
             "conference": null,
             "school": null
           },
@@ -8277,8 +8278,8 @@
         "players": [
           {
             "rank": "1",
-            "national_rank": "15",
-            "rank_number": 15,
+            "national_rank": "13",
+            "rank_number": 13,
             "name": "Zam Plante",
             "team": "Minn. Duluth",
             "cl": "Jr.",
@@ -8322,8 +8323,8 @@
           },
           {
             "rank": "4",
-            "national_rank": "30",
-            "rank_number": 30,
+            "national_rank": "29",
+            "rank_number": 29,
             "name": "William Whitelaw",
             "team": "Western Mich.",
             "cl": "Sr.",
@@ -8442,8 +8443,8 @@
           },
           {
             "rank": "T12",
-            "national_rank": "T56",
-            "rank_number": 56,
+            "national_rank": "T55",
+            "rank_number": 55,
             "name": "Hunter Anderson",
             "team": "Minn. Duluth",
             "cl": "So.",
@@ -8457,8 +8458,8 @@
           },
           {
             "rank": "T12",
-            "national_rank": "T56",
-            "rank_number": 56,
+            "national_rank": "T55",
+            "rank_number": 55,
             "name": "Daxon Rudolph",
             "team": "Denver",
             "cl": "Fr.",
@@ -8472,8 +8473,8 @@
           },
           {
             "rank": "T12",
-            "national_rank": "T56",
-            "rank_number": 56,
+            "national_rank": "T55",
+            "rank_number": 55,
             "name": "Jayson Shaugabay",
             "team": "Minn. Duluth",
             "cl": "Jr.",
@@ -8621,8 +8622,8 @@
           },
           {
             "rank": "4",
-            "national_rank": "T26",
-            "rank_number": 26,
+            "national_rank": "T25",
+            "rank_number": 25,
             "name": "Nathan Pilling",
             "team": "St. Thomas (MN)",
             "cl": "So.",
@@ -8634,8 +8635,8 @@
           },
           {
             "rank": "5",
-            "national_rank": "31",
-            "rank_number": 31,
+            "national_rank": "30",
+            "rank_number": 30,
             "name": "Daxon Rudolph",
             "team": "Denver",
             "cl": "Fr.",
@@ -8647,8 +8648,8 @@
           },
           {
             "rank": "6",
-            "national_rank": "T34",
-            "rank_number": 34,
+            "national_rank": "T32",
+            "rank_number": 32,
             "name": "William Whitelaw",
             "team": "Western Mich.",
             "cl": "Sr.",
@@ -8686,8 +8687,8 @@
           },
           {
             "rank": "T9",
-            "national_rank": "T61",
-            "rank_number": 61,
+            "national_rank": "T62",
+            "rank_number": 62,
             "name": "Vincent Desjardins",
             "team": "Omaha",
             "cl": "Fr.",
@@ -8699,8 +8700,8 @@
           },
           {
             "rank": "T9",
-            "national_rank": "T61",
-            "rank_number": 61,
+            "national_rank": "T62",
+            "rank_number": 62,
             "name": "Marcus Nguyen",
             "team": "Omaha",
             "cl": "So.",
@@ -8712,8 +8713,8 @@
           },
           {
             "rank": "T9",
-            "national_rank": "T61",
-            "rank_number": 61,
+            "national_rank": "T62",
+            "rank_number": 62,
             "name": "Daniel Shlaine",
             "team": "Arizona St.",
             "cl": "So.",
@@ -8738,8 +8739,8 @@
           },
           {
             "rank": "13",
-            "national_rank": "T73",
-            "rank_number": 73,
+            "national_rank": "T74",
+            "rank_number": 74,
             "name": "Will Zellers",
             "team": "North Dakota",
             "cl": "So.",
@@ -8799,8 +8800,8 @@
           },
           {
             "rank": "2",
-            "national_rank": "T18",
-            "rank_number": 18,
+            "national_rank": "T17",
+            "rank_number": 17,
             "name": "Jayson Shaugabay",
             "team": "Minn. Duluth",
             "cl": "Jr.",
@@ -8812,8 +8813,8 @@
           },
           {
             "rank": "3",
-            "national_rank": "T20",
-            "rank_number": 20,
+            "national_rank": "T19",
+            "rank_number": 19,
             "name": "Jonas Woo",
             "team": "Arizona St.",
             "cl": "Fr.",
@@ -8947,8 +8948,8 @@
         "players": [
           {
             "rank": "1",
-            "national_rank": "T6",
-            "rank_number": 6,
+            "national_rank": "T7",
+            "rank_number": 7,
             "name": "Daxon Rudolph",
             "team": "Denver",
             "cl": "Fr.",
@@ -9031,8 +9032,8 @@
           },
           {
             "rank": "T8",
-            "national_rank": "T38",
-            "rank_number": 38,
+            "national_rank": "T39",
+            "rank_number": 39,
             "name": "Ben Muthersbaugh",
             "team": "Arizona St.",
             "cl": "Jr.",
@@ -9043,8 +9044,8 @@
           },
           {
             "rank": "T8",
-            "national_rank": "T38",
-            "rank_number": 38,
+            "national_rank": "T39",
+            "rank_number": 39,
             "name": "Luke Woodworth",
             "team": "Omaha",
             "cl": "So.",
@@ -9055,8 +9056,8 @@
           },
           {
             "rank": "T8",
-            "national_rank": "T38",
-            "rank_number": 38,
+            "national_rank": "T39",
+            "rank_number": 39,
             "name": "Adam Benák",
             "team": "Western Mich.",
             "cl": "Fr.",
@@ -9067,8 +9068,8 @@
           },
           {
             "rank": "T8",
-            "national_rank": "T38",
-            "rank_number": 38,
+            "national_rank": "T39",
+            "rank_number": 39,
             "name": "Hudson Malinoski",
             "team": "North Dakota",
             "cl": "Sr.",
@@ -9079,8 +9080,8 @@
           },
           {
             "rank": "T8",
-            "national_rank": "T38",
-            "rank_number": 38,
+            "national_rank": "T39",
+            "rank_number": 39,
             "name": "Joona Väisänen",
             "team": "Western Mich.",
             "cl": "Jr.",
@@ -9091,8 +9092,8 @@
           },
           {
             "rank": "T8",
-            "national_rank": "T38",
-            "rank_number": 38,
+            "national_rank": "T39",
+            "rank_number": 39,
             "name": "Nathan Behm",
             "team": "Arizona St.",
             "cl": "Fr.",
@@ -9103,8 +9104,8 @@
           },
           {
             "rank": "T8",
-            "national_rank": "T38",
-            "rank_number": 38,
+            "national_rank": "T39",
+            "rank_number": 39,
             "name": "Ilia Morozov",
             "team": "Miami (OH)",
             "cl": "So.",
@@ -9115,8 +9116,8 @@
           },
           {
             "rank": "T8",
-            "national_rank": "T38",
-            "rank_number": 38,
+            "national_rank": "T39",
+            "rank_number": 39,
             "name": "Nathan Pilling",
             "team": "St. Thomas (MN)",
             "cl": "So.",
@@ -9127,8 +9128,8 @@
           },
           {
             "rank": "T8",
-            "national_rank": "T38",
-            "rank_number": 38,
+            "national_rank": "T39",
+            "rank_number": 39,
             "name": "Kyle Smolen",
             "team": "Arizona St.",
             "cl": "Sr.",
@@ -9139,8 +9140,8 @@
           },
           {
             "rank": "T8",
-            "national_rank": "T38",
-            "rank_number": 38,
+            "national_rank": "T39",
+            "rank_number": 39,
             "name": "Will Zellers",
             "team": "North Dakota",
             "cl": "So.",
@@ -9151,8 +9152,8 @@
           },
           {
             "rank": "T8",
-            "national_rank": "T38",
-            "rank_number": 38,
+            "national_rank": "T39",
+            "rank_number": 39,
             "name": "Zam Plante",
             "team": "Minn. Duluth",
             "cl": "Jr.",
@@ -9242,8 +9243,8 @@
           },
           {
             "rank": "T5",
-            "national_rank": "T23",
-            "rank_number": 23,
+            "national_rank": "T24",
+            "rank_number": 24,
             "name": "Carmelo Crandell",
             "team": "Colorado Col.",
             "cl": "So.",
@@ -9254,8 +9255,8 @@
           },
           {
             "rank": "T5",
-            "national_rank": "T23",
-            "rank_number": 23,
+            "national_rank": "T24",
+            "rank_number": 24,
             "name": "David Deputy",
             "team": "Miami (OH)",
             "cl": "So.",
@@ -9266,8 +9267,8 @@
           },
           {
             "rank": "T5",
-            "national_rank": "T23",
-            "rank_number": 23,
+            "national_rank": "T24",
+            "rank_number": 24,
             "name": "Tommy Lafrenière",
             "team": "Western Mich.",
             "cl": "Fr.",
@@ -9278,8 +9279,8 @@
           },
           {
             "rank": "T5",
-            "national_rank": "T23",
-            "rank_number": 23,
+            "national_rank": "T24",
+            "rank_number": 24,
             "name": "Cooper Simpson",
             "team": "North Dakota",
             "cl": "Fr.",
@@ -9290,8 +9291,8 @@
           },
           {
             "rank": "T5",
-            "national_rank": "T23",
-            "rank_number": 23,
+            "national_rank": "T24",
+            "rank_number": 24,
             "name": "William Whitelaw",
             "team": "Western Mich.",
             "cl": "Sr.",
@@ -9302,8 +9303,8 @@
           },
           {
             "rank": "T5",
-            "national_rank": "T23",
-            "rank_number": 23,
+            "national_rank": "T24",
+            "rank_number": 24,
             "name": "Austin Baker",
             "team": "Miami (OH)",
             "cl": "So.",
@@ -9314,8 +9315,8 @@
           },
           {
             "rank": "T5",
-            "national_rank": "T23",
-            "rank_number": 23,
+            "national_rank": "T24",
+            "rank_number": 24,
             "name": "Jack Beck",
             "team": "Arizona St.",
             "cl": "So.",
@@ -9326,8 +9327,8 @@
           },
           {
             "rank": "T5",
-            "national_rank": "T23",
-            "rank_number": 23,
+            "national_rank": "T24",
+            "rank_number": 24,
             "name": "Nathan Pilling",
             "team": "St. Thomas (MN)",
             "cl": "So.",
@@ -9338,8 +9339,8 @@
           },
           {
             "rank": "T5",
-            "national_rank": "T23",
-            "rank_number": 23,
+            "national_rank": "T24",
+            "rank_number": 24,
             "name": "Quinn Rudrud",
             "team": "St. Thomas (MN)",
             "cl": "Sr.",
@@ -9350,8 +9351,8 @@
           },
           {
             "rank": "T5",
-            "national_rank": "T23",
-            "rank_number": 23,
+            "national_rank": "T24",
+            "rank_number": 24,
             "name": "Lucas Van Vliet",
             "team": "St. Thomas (MN)",
             "cl": "So.",
@@ -9362,8 +9363,8 @@
           },
           {
             "rank": "T5",
-            "national_rank": "T23",
-            "rank_number": 23,
+            "national_rank": "T24",
+            "rank_number": 24,
             "name": "Cole Reschny",
             "team": "North Dakota",
             "cl": "So.",
@@ -9374,8 +9375,8 @@
           },
           {
             "rank": "T5",
-            "national_rank": "T23",
-            "rank_number": 23,
+            "national_rank": "T24",
+            "rank_number": 24,
             "name": "Will Zellers",
             "team": "North Dakota",
             "cl": "So.",
@@ -9386,8 +9387,8 @@
           },
           {
             "rank": "T5",
-            "national_rank": "T23",
-            "rank_number": 23,
+            "national_rank": "T24",
+            "rank_number": 24,
             "name": "Klavs Veinbergs",
             "team": "Colorado Col.",
             "cl": "Sr.",
@@ -9448,8 +9449,8 @@
           },
           {
             "rank": "2",
-            "national_rank": "14",
-            "rank_number": 14,
+            "national_rank": "13",
+            "rank_number": 13,
             "name": "William Lacelle",
             "team": "Omaha",
             "cl": "Fr.",
@@ -9487,8 +9488,8 @@
           },
           {
             "rank": "5",
-            "national_rank": "26",
-            "rank_number": 26,
+            "national_rank": "24",
+            "rank_number": 24,
             "name": "Caleb Heil",
             "team": "North Dakota",
             "cl": "Fr.",
@@ -9500,8 +9501,8 @@
           },
           {
             "rank": "6",
-            "national_rank": "30",
-            "rank_number": 30,
+            "national_rank": "29",
+            "rank_number": 29,
             "name": "Quentin Miller",
             "team": "Western Mich.",
             "cl": "So.",
@@ -9513,8 +9514,8 @@
           },
           {
             "rank": "7",
-            "national_rank": "32",
-            "rank_number": 32,
+            "national_rank": "31",
+            "rank_number": 31,
             "name": "Samuel Urban",
             "team": "Arizona St.",
             "cl": "So.",
@@ -9526,8 +9527,8 @@
           },
           {
             "rank": "8",
-            "national_rank": "34",
-            "rank_number": 34,
+            "national_rank": "33",
+            "rank_number": 33,
             "name": "Yan Shostak",
             "team": "St. Cloud St.",
             "cl": "So.",
@@ -9639,8 +9640,8 @@
           },
           {
             "rank": "3",
-            "national_rank": "12",
-            "rank_number": 12,
+            "national_rank": "10",
+            "rank_number": 10,
             "name": "Johnny Hicks",
             "team": "Denver",
             "cl": "So.",
@@ -9652,8 +9653,8 @@
           },
           {
             "rank": "4",
-            "national_rank": "15",
-            "rank_number": 15,
+            "national_rank": "13",
+            "rank_number": 13,
             "name": "Quentin Miller",
             "team": "Western Mich.",
             "cl": "So.",
@@ -9665,8 +9666,8 @@
           },
           {
             "rank": "5",
-            "national_rank": "18",
-            "rank_number": 18,
+            "national_rank": "17",
+            "rank_number": 17,
             "name": "Jackson Unger",
             "team": "Colorado Col.",
             "cl": "So.",
@@ -9916,8 +9917,8 @@
           },
           {
             "rank": "9",
-            "national_rank": "29",
-            "rank_number": 29,
+            "national_rank": "28",
+            "rank_number": 28,
             "name": "Jan Špunar",
             "team": "North Dakota",
             "cl": "So.",
@@ -9981,8 +9982,8 @@
           },
           {
             "rank": "3",
-            "national_rank": "T10",
-            "rank_number": 10,
+            "national_rank": "T11",
+            "rank_number": 11,
             "team": "Minn. Duluth",
             "gm": "20",
             "goals": "70",
@@ -9992,8 +9993,8 @@
           },
           {
             "rank": "4",
-            "national_rank": "T13",
-            "rank_number": 13,
+            "national_rank": "14",
+            "rank_number": 14,
             "team": "North Dakota",
             "gm": "19",
             "goals": "66",
@@ -10036,8 +10037,8 @@
           },
           {
             "rank": "8",
-            "national_rank": "T22",
-            "rank_number": 22,
+            "national_rank": "T23",
+            "rank_number": 23,
             "team": "Miami (OH)",
             "gm": "18",
             "goals": "56",
@@ -10096,8 +10097,8 @@
         "teams": [
           {
             "rank": "1",
-            "national_rank": "5",
-            "rank_number": 5,
+            "national_rank": "4",
+            "rank_number": 4,
             "team": "Minn. Duluth",
             "gm": "20",
             "opp_goals": "36",
@@ -10107,8 +10108,8 @@
           },
           {
             "rank": "2",
-            "national_rank": "8",
-            "rank_number": 8,
+            "national_rank": "7",
+            "rank_number": 7,
             "team": "Denver",
             "gm": "20",
             "opp_goals": "43",
@@ -10118,8 +10119,8 @@
           },
           {
             "rank": "3",
-            "national_rank": "9",
-            "rank_number": 9,
+            "national_rank": "8",
+            "rank_number": 8,
             "team": "North Dakota",
             "gm": "19",
             "opp_goals": "41",
@@ -10129,8 +10130,8 @@
           },
           {
             "rank": "4",
-            "national_rank": "T12",
-            "rank_number": 12,
+            "national_rank": "11",
+            "rank_number": 11,
             "team": "Miami (OH)",
             "gm": "18",
             "opp_goals": "40",
@@ -10140,8 +10141,8 @@
           },
           {
             "rank": "5",
-            "national_rank": "14",
-            "rank_number": 14,
+            "national_rank": "12",
+            "rank_number": 12,
             "team": "Western Mich.",
             "gm": "17",
             "opp_goals": "38",
@@ -10151,8 +10152,8 @@
           },
           {
             "rank": "6",
-            "national_rank": "15",
-            "rank_number": 15,
+            "national_rank": "13",
+            "rank_number": 13,
             "team": "Colorado Col.",
             "gm": "20",
             "opp_goals": "45",
@@ -10237,7 +10238,7 @@
         "teams": [
           {
             "rank": "1",
-            "national_rank": "6",
+            "national_rank": "T6",
             "rank_number": 6,
             "team": "Minn. Duluth",
             "gm": "20",
@@ -10285,7 +10286,7 @@
           },
           {
             "rank": "5",
-            "national_rank": "T13",
+            "national_rank": "13",
             "rank_number": 13,
             "team": "Colorado Col.",
             "gm": "20",
@@ -10450,7 +10451,7 @@
           },
           {
             "rank": "7",
-            "national_rank": "31",
+            "national_rank": "T31",
             "rank_number": 31,
             "team": "St. Cloud St.",
             "ppg": "9",
@@ -10461,8 +10462,8 @@
           },
           {
             "rank": "8",
-            "national_rank": "32",
-            "rank_number": 32,
+            "national_rank": "33",
+            "rank_number": 33,
             "team": "Western Mich.",
             "ppg": "14",
             "ppa": "72",
@@ -10554,8 +10555,8 @@
           },
           {
             "rank": "4",
-            "national_rank": "13",
-            "rank_number": 13,
+            "national_rank": "12",
+            "rank_number": 12,
             "team": "Miami (OH)",
             "opp_ppg": "10",
             "opp_pp_att": "72",
@@ -10565,8 +10566,8 @@
           },
           {
             "rank": "5",
-            "national_rank": "15",
-            "rank_number": 15,
+            "national_rank": "14",
+            "rank_number": 14,
             "team": "North Dakota",
             "opp_ppg": "7",
             "opp_pp_att": "48",
@@ -10576,8 +10577,8 @@
           },
           {
             "rank": "6",
-            "national_rank": "19",
-            "rank_number": 19,
+            "national_rank": "18",
+            "rank_number": 18,
             "team": "Colorado Col.",
             "opp_ppg": "11",
             "opp_pp_att": "68",
@@ -10587,8 +10588,8 @@
           },
           {
             "rank": "7",
-            "national_rank": "28",
-            "rank_number": 28,
+            "national_rank": "27",
+            "rank_number": 27,
             "team": "Omaha",
             "opp_ppg": "12",
             "opp_pp_att": "63",
@@ -10680,8 +10681,8 @@
           },
           {
             "rank": "3",
-            "national_rank": "30",
-            "rank_number": 30,
+            "national_rank": "31",
+            "rank_number": 31,
             "team": "St. Thomas (MN)",
             "gm": "18",
             "tm_pen_min": "183",
@@ -10702,8 +10703,8 @@
           },
           {
             "rank": "5",
-            "national_rank": "36",
-            "rank_number": 36,
+            "national_rank": "37",
+            "rank_number": 37,
             "team": "Colorado Col.",
             "gm": "20",
             "tm_pen_min": "189",
@@ -10746,8 +10747,8 @@
           },
           {
             "rank": "9",
-            "national_rank": "T53",
-            "rank_number": 53,
+            "national_rank": "T52",
+            "rank_number": 52,
             "team": "St. Cloud St.",
             "gm": "18",
             "tm_pen_min": "143",
@@ -10883,8 +10884,8 @@
           },
           {
             "rank": "8",
-            "national_rank": "39",
-            "rank_number": 39,
+            "national_rank": "38",
+            "rank_number": 38,
             "team": "Miami (OH)",
             "gm": "18",
             "fo_won": "519",
@@ -10907,8 +10908,8 @@
           },
           {
             "rank": "10",
-            "national_rank": "48",
-            "rank_number": 48,
+            "national_rank": "50",
+            "rank_number": 50,
             "team": "Minn. Duluth",
             "gm": "20",
             "fo_won": "563",
